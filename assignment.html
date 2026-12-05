@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assignment: RefDesk, pivot or persevere? · Lean Thinking for AI Product Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+<a class="brand" href="index.html"><span class="dots"><i></i><i></i><i></i></span>Lean Thinking for AI PM</a>
+<nav class="main">
+<a href="index.html">Start</a>
+<a href="origins.html">1 Origins</a>
+<a href="customers.html">2 Customers</a>
+<a href="experiments.html">3 Experiments</a>
+<a href="ai-agents.html">4 AI and agents</a>
+<a href="practice.html">5 Practice</a>
+<a href="library.html">Library</a>
+</nav></div></header>
+
+<main>
+<p class="eyebrow">Assignment · about 5 hours · individual or pairs</p>
+<h1>RefDesk: pivot or persevere?</h1>
+<p class="lede">You are the first product manager at a startup whose AI agent writes literature reviews. The founders want to spend the next quarter making the agent more autonomous. You have one week, eight weeks of pilot data, ten interview notes, and Claude Code as your analyst. Decide what the company should do.</p>
+
+<a class="btn" href="assignment/refdesk-starter.zip">Download the starter kit (.zip)</a>
+<a class="btn ghost" href="https://github.com/acatlin/pm_lean/tree/main/assignment/refdesk-starter">Browse it on GitHub</a>
+
+<h2>What you will practise</h2>
+<ul>
+<li>Committing to predictions before you see data.</li>
+<li>Interviewing real people about their past behaviour, and separating facts from compliments.</li>
+<li>Directing an agent to do analysis, and checking its work.</li>
+<li>Telling vanity metrics from actionable ones in an AI product.</li>
+<li>Making a pivot-or-persevere call and designing the cheapest next experiment.</li>
+</ul>
+
+<div class="callout blue">
+<strong class="label">How to use Claude Code here</strong>
+<p>Claude Code is your analyst. It reads files, writes and runs Python, builds pages and publishes them. It is not the decision maker, and the starter kit’s <code>CLAUDE.md</code> tells it so. You are graded on your judgement and on how well you directed and checked the agent, not on whether the agent can write a memo.</p>
+</div>
+
+<h2>Step by step</h2>
+<ol class="steps">
+<li>
+<strong>Set up (15 minutes).</strong>
+<p>Unzip the starter kit, open a terminal in the folder, and start a repository and Claude Code.</p>
+<pre><code>cd refdesk-starter
+git init -b main
+git add -A && git commit -m "Starter kit"
+claude</code></pre>
+<p>Read <code>README.md</code> and <code>founder_dashboard.md</code> yourself. Do not open <code>data/</code> or <code>interviews/</code> yet.</p>
+</li>
+<li>
+<strong>Predict (20 minutes).</strong>
+<p>Fill in <code>PREDICTIONS.md</code>: six numeric predictions, your current recommendation, and what evidence would change your mind. Commit it before you go on. The commit time shows that you predicted first.</p>
+<pre><code>git add PREDICTIONS.md && git commit -m "Predictions before looking at the data"</code></pre>
+</li>
+<li>
+<strong>Talk to three real people (60 minutes).</strong>
+<p>Find three people who have written a literature review, a thesis or a paper with a long reference list. They must not be students in this course. Talk to each for about ten minutes. Follow the three rules from <a href="customers.html">page 2</a>: their life, not your idea; the past, not the future; listen more than you talk. Do not pitch RefDesk.</p>
+<p>First, ask Claude Code to pressure-test your questions:</p>
+<div class="prompt-box"><button class="copy-btn" data-target="p-script">Copy</button>
+<pre id="p-script">Here are the questions I plan to ask someone about the last time they wrote a literature review or prepared a reference list. For each question, tell me whether it asks about past behaviour or invites an opinion, a compliment or a prediction. Rewrite the weak ones. Do not add questions that mention our product.
+
+[paste your questions]</pre></div>
+<p>Write up each conversation in <code>interviews/real-1.md</code> to <code>real-3.md</code>. Use first names or initials only. Record what they said they did, as close to their words as you can.</p>
+</li>
+<li>
+<strong>Analyse the pilot with your agent (90 minutes).</strong>
+<p>Now open the data. Ask Claude Code to answer the seven questions below. Ask one at a time, read the code it writes, and have it save each table under <code>analysis/</code>.</p>
+<div class="table-wrap">
+<table>
+<tr><th>#</th><th>Question</th></tr>
+<tr><td>A1</td><td>Reproduce every number on the founders’ dashboard. Which of them could have gone down during the pilot?</td></tr>
+<tr><td>A2</td><td>Build a cohort retention table: for each signup week, what share of users were active 1, 2, 3 and 4 weeks later? Did the releases in weeks 3, 5 and 7 change anything?</td></tr>
+<tr><td>A3</td><td>Break four-week retention down by segment and by acquisition channel. What share of sign-ups does each segment account for?</td></tr>
+<tr><td>A4</td><td>For each task type: number of tasks, completion rate, acceptance rate, average cost, cost per accepted task, and share of citations found wrong. What share of total spend goes to each type?</td></tr>
+<tr><td>A5</td><td>What share of tasks were rated? Who rates? What would the average rating be if every task had been rated?</td></tr>
+<tr><td>A6</td><td>What do the support tickets say, by category?</td></tr>
+<tr><td>A7</td><td>Read the ten founder interviews. For each one, list the facts about past behaviour, the compliments and predictions, and any commitments. Compare your reading with the founder’s note at the bottom of each file.</td></tr>
+</table>
+</div>
+<p><strong>Check the agent.</strong> Pick two numbers it reported and verify them yourself, in a spreadsheet or your own code. Note in your reflection what you checked and whether it matched. Then ask the agent one hard question about its own analysis: “Which of these comparisons could be confounded, and by what?”</p>
+</li>
+<li>
+<strong>Decide (45 minutes).</strong>
+<p>Write <code>DECISION_MEMO.md</code> using the template, two pages at most. State your recommendation in the first sentence. If you recommend a pivot, name the type. Fill in the predictions-versus-results table honestly. Write this yourself.</p>
+</li>
+<li>
+<strong>Design and build the next experiment (60 minutes).</strong>
+<p>Choose the riskiest assumption behind your recommendation and design the cheapest test of it. State a falsifiable hypothesis, one metric, and a numeric threshold for both persevere and pivot. Pick the lowest rung of the <a href="ai-agents.html">ladder</a> that will do.</p>
+<p>Then have Claude Code build the artefact for the experiment and publish it. For a fake door, that is one page:</p>
+<div class="prompt-box"><button class="copy-btn" data-target="p-door">Copy</button>
+<pre id="p-door">Build a single self-contained HTML page at experiment/index.html for a fake-door test. Audience: [who]. Promise: [one sentence]. One call-to-action button: [text]. After the click, show an honest message that the product is not available yet, say this is a test of interest, and ask two short questions: [q1], [q2]. No tracking scripts and no collection of personal data. Then create a public GitHub repository for this folder, push it, enable GitHub Pages, and give me the URL.</pre></div>
+<p>For a concierge or Wizard of Oz test, the artefact is the script you would follow and the intake form. You do not need to run the experiment. You do need to make it ready to run.</p>
+</li>
+<li>
+<strong>Red-team and reflect (30 minutes).</strong>
+<p>Run the reviewer subagent that ships with the starter kit, then revise your memo.</p>
+<pre><code>Use the lean-skeptic subagent to review DECISION_MEMO.md.</code></pre>
+<p>Finish with <code>REFLECTION.md</code>, about 300 words: where the agent saved you time, where it was wrong or would have misled you, and one thing you learned from a real person that no dataset or model could have told you.</p>
+</li>
+</ol>
+
+<h2>What to hand in</h2>
+<p>A link to your repository, or a zip of the folder, containing:</p>
+<ul>
+<li><code>PREDICTIONS.md</code>, committed before any analysis</li>
+<li><code>interviews/real-1.md</code> to <code>real-3.md</code></li>
+<li><code>analysis/</code> with the scripts and tables behind every number you cite</li>
+<li><code>DECISION_MEMO.md</code></li>
+<li>the experiment artefact and its public URL</li>
+<li><code>REFLECTION.md</code></li>
+</ul>
+
+<h2>How it is graded</h2>
+<div class="table-wrap">
+<table>
+<tr><th>Criterion</th><th class="num">Points</th><th>What earns full marks</th></tr>
+<tr><td>Predictions</td><td class="num">10</td><td>Numeric, committed before the data, and compared honestly with results</td></tr>
+<tr><td>Real interviews</td><td class="num">15</td><td>Three conversations about past behaviour; no pitching; facts separated from opinions</td></tr>
+<tr><td>Analysis</td><td class="num">25</td><td>All seven questions answered correctly, reproducibly, with two numbers independently checked</td></tr>
+<tr><td>Decision memo</td><td class="num">25</td><td>A clear call supported by actionable metrics and interview evidence; limits acknowledged</td></tr>
+<tr><td>Next experiment</td><td class="num">15</td><td>Falsifiable, cheapest rung, threshold set in advance, artefact built and published</td></tr>
+<tr><td>Reflection</td><td class="num">10</td><td>Specific about what the agent got right and wrong, and what only a customer could tell you</td></tr>
+</table>
+</div>
+
+<div class="callout">
+<strong class="label">Two rules</strong>
+<p>Do not ask a model to invent your three interviews. Simulated customers are not evidence, and it will be obvious. And do not let the agent write your recommendation. If your memo could have been written without reading the data, it will be graded that way.</p>
+</div>
+
+<p class="meta">The RefDesk company, its users and its data are fictional and were generated for this assignment.</p>
+
+<div class="pager">
+<a href="practice.html"><span>Back</span>5. Practice</a>
+<a class="next" href="tutor.html"><span>Next</span>AI tutor</a>
+</div>
+</main>
+
+<footer class="site"><div class="inner">Lean Thinking for AI Product Management · a short course module for graduate data science students.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

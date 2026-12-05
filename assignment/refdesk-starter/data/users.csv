@@ -1,0 +1,1401 @@
+user_id,signup_week,segment,department,channel
+U0001,1,masters_coursework,Education,class_promo
+U0002,1,masters_coursework,Public Health,word_of_mouth
+U0003,1,masters_coursework,Psychology,class_promo
+U0004,1,masters_coursework,Psychology,campus_flyer
+U0005,1,masters_coursework,Computer Science,class_promo
+U0006,1,masters_coursework,Psychology,campus_flyer
+U0007,1,masters_coursework,Biology,class_promo
+U0008,1,masters_coursework,Education,class_promo
+U0009,1,masters_coursework,Economics,class_promo
+U0010,1,masters_coursework,Biology,campus_flyer
+U0011,1,masters_coursework,Economics,class_promo
+U0012,1,phd_thesis,Psychology,word_of_mouth
+U0013,1,masters_coursework,Education,class_promo
+U0014,1,masters_coursework,Psychology,class_promo
+U0015,1,masters_coursework,Engineering,class_promo
+U0016,1,masters_coursework,Economics,campus_flyer
+U0017,1,masters_coursework,Economics,class_promo
+U0018,1,masters_coursework,Economics,class_promo
+U0019,1,phd_thesis,Public Health,class_promo
+U0020,1,masters_coursework,Education,class_promo
+U0021,1,phd_thesis,Engineering,library_workshop
+U0022,1,masters_coursework,Biology,class_promo
+U0023,1,masters_coursework,Economics,social
+U0024,1,research_staff,Biology,word_of_mouth
+U0025,1,phd_thesis,Psychology,word_of_mouth
+U0026,1,research_staff,Public Health,word_of_mouth
+U0027,1,masters_coursework,Education,class_promo
+U0028,1,masters_coursework,Biology,social
+U0029,1,masters_coursework,Engineering,class_promo
+U0030,1,masters_coursework,Biology,class_promo
+U0031,1,phd_thesis,Biology,social
+U0032,1,masters_coursework,Education,class_promo
+U0033,1,faculty,Economics,word_of_mouth
+U0034,1,masters_coursework,Engineering,social
+U0035,1,research_staff,Economics,social
+U0036,1,masters_coursework,Engineering,social
+U0037,1,research_staff,Computer Science,word_of_mouth
+U0038,1,phd_thesis,Engineering,library_workshop
+U0039,1,masters_coursework,Computer Science,campus_flyer
+U0040,1,masters_coursework,Education,campus_flyer
+U0041,1,masters_coursework,Public Health,campus_flyer
+U0042,1,masters_coursework,Biology,class_promo
+U0043,1,masters_coursework,Public Health,campus_flyer
+U0044,1,masters_coursework,Public Health,class_promo
+U0045,1,masters_coursework,Economics,class_promo
+U0046,1,masters_coursework,Biology,class_promo
+U0047,1,masters_coursework,Psychology,class_promo
+U0048,1,masters_coursework,Computer Science,class_promo
+U0049,1,masters_coursework,Economics,social
+U0050,1,research_staff,Psychology,library_workshop
+U0051,1,masters_coursework,Psychology,campus_flyer
+U0052,1,faculty,Public Health,library_workshop
+U0053,1,masters_coursework,Psychology,class_promo
+U0054,1,masters_coursework,Economics,class_promo
+U0055,1,masters_coursework,Economics,campus_flyer
+U0056,1,phd_thesis,Biology,social
+U0057,1,masters_coursework,Computer Science,class_promo
+U0058,1,masters_coursework,Engineering,social
+U0059,1,masters_coursework,Public Health,campus_flyer
+U0060,1,masters_coursework,Psychology,class_promo
+U0061,1,masters_coursework,Public Health,campus_flyer
+U0062,1,research_staff,Engineering,campus_flyer
+U0063,1,masters_coursework,Biology,campus_flyer
+U0064,1,research_staff,Public Health,word_of_mouth
+U0065,1,research_staff,Education,word_of_mouth
+U0066,1,masters_coursework,Public Health,campus_flyer
+U0067,1,research_staff,Psychology,social
+U0068,1,masters_coursework,Computer Science,social
+U0069,1,masters_coursework,Education,class_promo
+U0070,1,masters_coursework,Biology,class_promo
+U0071,1,masters_coursework,Education,class_promo
+U0072,1,phd_thesis,Psychology,word_of_mouth
+U0073,1,masters_coursework,Economics,campus_flyer
+U0074,1,faculty,Economics,library_workshop
+U0075,1,masters_coursework,Economics,campus_flyer
+U0076,1,research_staff,Engineering,word_of_mouth
+U0077,1,research_staff,Biology,word_of_mouth
+U0078,1,research_staff,Computer Science,word_of_mouth
+U0079,1,masters_coursework,Psychology,campus_flyer
+U0080,1,research_staff,Engineering,library_workshop
+U0081,1,masters_coursework,Computer Science,campus_flyer
+U0082,1,masters_coursework,Biology,social
+U0083,1,masters_coursework,Engineering,social
+U0084,1,phd_thesis,Engineering,library_workshop
+U0085,1,phd_thesis,Engineering,library_workshop
+U0086,1,masters_coursework,Public Health,class_promo
+U0087,1,masters_coursework,Engineering,class_promo
+U0088,1,masters_coursework,Economics,campus_flyer
+U0089,1,masters_coursework,Computer Science,class_promo
+U0090,1,masters_coursework,Education,campus_flyer
+U0091,2,masters_coursework,Economics,social
+U0092,2,masters_coursework,Education,class_promo
+U0093,2,masters_coursework,Public Health,class_promo
+U0094,2,phd_thesis,Economics,library_workshop
+U0095,2,masters_coursework,Engineering,class_promo
+U0096,2,phd_thesis,Economics,class_promo
+U0097,2,phd_thesis,Economics,social
+U0098,2,masters_coursework,Engineering,class_promo
+U0099,2,masters_coursework,Computer Science,class_promo
+U0100,2,masters_coursework,Public Health,campus_flyer
+U0101,2,masters_coursework,Education,class_promo
+U0102,2,phd_thesis,Engineering,class_promo
+U0103,2,research_staff,Economics,campus_flyer
+U0104,2,faculty,Engineering,word_of_mouth
+U0105,2,phd_thesis,Economics,word_of_mouth
+U0106,2,masters_coursework,Economics,class_promo
+U0107,2,masters_coursework,Computer Science,campus_flyer
+U0108,2,masters_coursework,Computer Science,class_promo
+U0109,2,masters_coursework,Computer Science,campus_flyer
+U0110,2,research_staff,Psychology,word_of_mouth
+U0111,2,phd_thesis,Computer Science,library_workshop
+U0112,2,masters_coursework,Economics,class_promo
+U0113,2,masters_coursework,Public Health,campus_flyer
+U0114,2,faculty,Public Health,library_workshop
+U0115,2,masters_coursework,Biology,campus_flyer
+U0116,2,masters_coursework,Public Health,class_promo
+U0117,2,phd_thesis,Public Health,word_of_mouth
+U0118,2,masters_coursework,Public Health,campus_flyer
+U0119,2,masters_coursework,Engineering,campus_flyer
+U0120,2,masters_coursework,Economics,social
+U0121,2,masters_coursework,Education,campus_flyer
+U0122,2,phd_thesis,Economics,word_of_mouth
+U0123,2,phd_thesis,Economics,word_of_mouth
+U0124,2,masters_coursework,Public Health,campus_flyer
+U0125,2,masters_coursework,Education,class_promo
+U0126,2,research_staff,Education,library_workshop
+U0127,2,masters_coursework,Engineering,class_promo
+U0128,2,phd_thesis,Biology,class_promo
+U0129,2,phd_thesis,Public Health,word_of_mouth
+U0130,2,masters_coursework,Education,campus_flyer
+U0131,2,masters_coursework,Public Health,class_promo
+U0132,2,masters_coursework,Education,class_promo
+U0133,2,masters_coursework,Engineering,class_promo
+U0134,2,masters_coursework,Biology,campus_flyer
+U0135,2,masters_coursework,Education,social
+U0136,2,masters_coursework,Education,social
+U0137,2,masters_coursework,Engineering,class_promo
+U0138,2,masters_coursework,Psychology,class_promo
+U0139,2,masters_coursework,Public Health,class_promo
+U0140,2,masters_coursework,Biology,campus_flyer
+U0141,2,masters_coursework,Public Health,social
+U0142,2,masters_coursework,Psychology,campus_flyer
+U0143,2,phd_thesis,Engineering,word_of_mouth
+U0144,2,phd_thesis,Economics,class_promo
+U0145,2,phd_thesis,Computer Science,word_of_mouth
+U0146,2,masters_coursework,Engineering,class_promo
+U0147,2,masters_coursework,Psychology,class_promo
+U0148,2,masters_coursework,Psychology,social
+U0149,2,research_staff,Economics,word_of_mouth
+U0150,2,masters_coursework,Public Health,campus_flyer
+U0151,2,masters_coursework,Education,campus_flyer
+U0152,2,masters_coursework,Biology,class_promo
+U0153,2,phd_thesis,Economics,library_workshop
+U0154,2,phd_thesis,Engineering,word_of_mouth
+U0155,2,masters_coursework,Computer Science,campus_flyer
+U0156,2,phd_thesis,Public Health,class_promo
+U0157,2,masters_coursework,Public Health,class_promo
+U0158,2,research_staff,Biology,library_workshop
+U0159,2,masters_coursework,Public Health,class_promo
+U0160,2,masters_coursework,Psychology,campus_flyer
+U0161,2,research_staff,Economics,social
+U0162,2,masters_coursework,Public Health,class_promo
+U0163,2,phd_thesis,Economics,library_workshop
+U0164,2,masters_coursework,Engineering,class_promo
+U0165,2,phd_thesis,Biology,library_workshop
+U0166,2,research_staff,Psychology,social
+U0167,2,masters_coursework,Economics,campus_flyer
+U0168,2,masters_coursework,Public Health,campus_flyer
+U0169,2,masters_coursework,Psychology,class_promo
+U0170,2,phd_thesis,Biology,word_of_mouth
+U0171,2,research_staff,Computer Science,word_of_mouth
+U0172,2,masters_coursework,Engineering,class_promo
+U0173,2,masters_coursework,Biology,campus_flyer
+U0174,2,masters_coursework,Psychology,social
+U0175,2,masters_coursework,Psychology,class_promo
+U0176,2,masters_coursework,Biology,social
+U0177,2,masters_coursework,Engineering,class_promo
+U0178,2,masters_coursework,Biology,campus_flyer
+U0179,2,masters_coursework,Computer Science,campus_flyer
+U0180,2,masters_coursework,Psychology,class_promo
+U0181,2,masters_coursework,Public Health,campus_flyer
+U0182,2,masters_coursework,Computer Science,campus_flyer
+U0183,2,masters_coursework,Education,social
+U0184,2,masters_coursework,Biology,class_promo
+U0185,2,phd_thesis,Education,social
+U0186,2,masters_coursework,Economics,campus_flyer
+U0187,2,masters_coursework,Economics,social
+U0188,2,masters_coursework,Education,social
+U0189,2,faculty,Psychology,library_workshop
+U0190,2,masters_coursework,Economics,class_promo
+U0191,2,masters_coursework,Psychology,social
+U0192,2,masters_coursework,Psychology,class_promo
+U0193,2,masters_coursework,Public Health,class_promo
+U0194,2,masters_coursework,Biology,campus_flyer
+U0195,2,masters_coursework,Economics,class_promo
+U0196,2,masters_coursework,Engineering,class_promo
+U0197,2,masters_coursework,Education,campus_flyer
+U0198,2,research_staff,Public Health,library_workshop
+U0199,2,phd_thesis,Engineering,class_promo
+U0200,2,masters_coursework,Engineering,class_promo
+U0201,3,masters_coursework,Economics,campus_flyer
+U0202,3,masters_coursework,Computer Science,word_of_mouth
+U0203,3,faculty,Computer Science,word_of_mouth
+U0204,3,masters_coursework,Economics,campus_flyer
+U0205,3,masters_coursework,Psychology,class_promo
+U0206,3,masters_coursework,Computer Science,class_promo
+U0207,3,masters_coursework,Public Health,social
+U0208,3,masters_coursework,Education,class_promo
+U0209,3,masters_coursework,Biology,campus_flyer
+U0210,3,masters_coursework,Biology,class_promo
+U0211,3,masters_coursework,Engineering,campus_flyer
+U0212,3,research_staff,Education,word_of_mouth
+U0213,3,masters_coursework,Education,class_promo
+U0214,3,masters_coursework,Economics,social
+U0215,3,research_staff,Psychology,word_of_mouth
+U0216,3,masters_coursework,Public Health,word_of_mouth
+U0217,3,phd_thesis,Engineering,word_of_mouth
+U0218,3,masters_coursework,Economics,class_promo
+U0219,3,masters_coursework,Psychology,class_promo
+U0220,3,masters_coursework,Biology,social
+U0221,3,masters_coursework,Psychology,class_promo
+U0222,3,masters_coursework,Computer Science,word_of_mouth
+U0223,3,masters_coursework,Economics,social
+U0224,3,masters_coursework,Engineering,campus_flyer
+U0225,3,masters_coursework,Education,class_promo
+U0226,3,masters_coursework,Biology,social
+U0227,3,masters_coursework,Psychology,class_promo
+U0228,3,research_staff,Economics,word_of_mouth
+U0229,3,masters_coursework,Biology,campus_flyer
+U0230,3,phd_thesis,Education,word_of_mouth
+U0231,3,research_staff,Biology,campus_flyer
+U0232,3,masters_coursework,Public Health,campus_flyer
+U0233,3,masters_coursework,Education,campus_flyer
+U0234,3,phd_thesis,Biology,library_workshop
+U0235,3,masters_coursework,Psychology,social
+U0236,3,masters_coursework,Economics,class_promo
+U0237,3,phd_thesis,Biology,social
+U0238,3,masters_coursework,Economics,class_promo
+U0239,3,masters_coursework,Engineering,campus_flyer
+U0240,3,masters_coursework,Engineering,campus_flyer
+U0241,3,research_staff,Psychology,word_of_mouth
+U0242,3,research_staff,Public Health,word_of_mouth
+U0243,3,masters_coursework,Psychology,social
+U0244,3,masters_coursework,Public Health,class_promo
+U0245,3,masters_coursework,Computer Science,class_promo
+U0246,3,masters_coursework,Psychology,class_promo
+U0247,3,masters_coursework,Education,social
+U0248,3,masters_coursework,Education,class_promo
+U0249,3,masters_coursework,Engineering,class_promo
+U0250,3,faculty,Education,word_of_mouth
+U0251,3,masters_coursework,Psychology,class_promo
+U0252,3,masters_coursework,Biology,class_promo
+U0253,3,masters_coursework,Economics,class_promo
+U0254,3,masters_coursework,Engineering,campus_flyer
+U0255,3,masters_coursework,Biology,campus_flyer
+U0256,3,masters_coursework,Biology,social
+U0257,3,masters_coursework,Economics,class_promo
+U0258,3,faculty,Economics,library_workshop
+U0259,3,masters_coursework,Economics,class_promo
+U0260,3,masters_coursework,Economics,social
+U0261,3,masters_coursework,Biology,campus_flyer
+U0262,3,masters_coursework,Economics,class_promo
+U0263,3,research_staff,Engineering,social
+U0264,3,masters_coursework,Psychology,class_promo
+U0265,3,masters_coursework,Public Health,campus_flyer
+U0266,3,masters_coursework,Economics,class_promo
+U0267,3,masters_coursework,Computer Science,campus_flyer
+U0268,3,masters_coursework,Biology,class_promo
+U0269,3,masters_coursework,Psychology,class_promo
+U0270,3,masters_coursework,Engineering,social
+U0271,3,masters_coursework,Economics,class_promo
+U0272,3,research_staff,Engineering,word_of_mouth
+U0273,3,masters_coursework,Psychology,class_promo
+U0274,3,masters_coursework,Psychology,campus_flyer
+U0275,3,masters_coursework,Public Health,campus_flyer
+U0276,3,research_staff,Engineering,word_of_mouth
+U0277,3,masters_coursework,Education,class_promo
+U0278,3,masters_coursework,Education,class_promo
+U0279,3,research_staff,Engineering,word_of_mouth
+U0280,3,masters_coursework,Computer Science,campus_flyer
+U0281,3,masters_coursework,Psychology,campus_flyer
+U0282,3,research_staff,Biology,word_of_mouth
+U0283,3,masters_coursework,Computer Science,class_promo
+U0284,3,research_staff,Education,word_of_mouth
+U0285,3,masters_coursework,Economics,class_promo
+U0286,3,phd_thesis,Computer Science,word_of_mouth
+U0287,3,masters_coursework,Biology,class_promo
+U0288,3,masters_coursework,Public Health,class_promo
+U0289,3,masters_coursework,Computer Science,campus_flyer
+U0290,3,masters_coursework,Computer Science,campus_flyer
+U0291,3,masters_coursework,Engineering,class_promo
+U0292,3,research_staff,Biology,social
+U0293,3,masters_coursework,Education,class_promo
+U0294,3,faculty,Biology,library_workshop
+U0295,3,masters_coursework,Education,campus_flyer
+U0296,3,masters_coursework,Engineering,class_promo
+U0297,3,masters_coursework,Biology,class_promo
+U0298,3,faculty,Engineering,social
+U0299,3,phd_thesis,Psychology,library_workshop
+U0300,3,masters_coursework,Psychology,campus_flyer
+U0301,3,faculty,Computer Science,library_workshop
+U0302,3,phd_thesis,Economics,word_of_mouth
+U0303,3,research_staff,Biology,campus_flyer
+U0304,3,masters_coursework,Psychology,social
+U0305,3,faculty,Public Health,library_workshop
+U0306,3,faculty,Public Health,word_of_mouth
+U0307,3,masters_coursework,Education,class_promo
+U0308,3,masters_coursework,Computer Science,class_promo
+U0309,3,faculty,Engineering,social
+U0310,3,masters_coursework,Psychology,social
+U0311,3,masters_coursework,Psychology,class_promo
+U0312,3,phd_thesis,Psychology,social
+U0313,3,phd_thesis,Psychology,word_of_mouth
+U0314,3,masters_coursework,Education,class_promo
+U0315,3,masters_coursework,Engineering,campus_flyer
+U0316,3,masters_coursework,Computer Science,social
+U0317,3,masters_coursework,Engineering,social
+U0318,3,masters_coursework,Economics,campus_flyer
+U0319,3,masters_coursework,Economics,campus_flyer
+U0320,3,masters_coursework,Psychology,class_promo
+U0321,3,masters_coursework,Psychology,campus_flyer
+U0322,3,masters_coursework,Engineering,class_promo
+U0323,3,masters_coursework,Economics,class_promo
+U0324,3,faculty,Public Health,library_workshop
+U0325,3,research_staff,Economics,library_workshop
+U0326,3,research_staff,Public Health,word_of_mouth
+U0327,3,phd_thesis,Biology,word_of_mouth
+U0328,3,masters_coursework,Biology,class_promo
+U0329,3,masters_coursework,Public Health,campus_flyer
+U0330,3,masters_coursework,Engineering,campus_flyer
+U0331,3,research_staff,Psychology,word_of_mouth
+U0332,3,research_staff,Engineering,word_of_mouth
+U0333,3,masters_coursework,Economics,social
+U0334,3,masters_coursework,Computer Science,class_promo
+U0335,3,masters_coursework,Education,campus_flyer
+U0336,3,masters_coursework,Public Health,social
+U0337,3,phd_thesis,Biology,word_of_mouth
+U0338,3,masters_coursework,Engineering,campus_flyer
+U0339,3,masters_coursework,Economics,campus_flyer
+U0340,3,masters_coursework,Biology,class_promo
+U0341,4,masters_coursework,Public Health,class_promo
+U0342,4,research_staff,Economics,social
+U0343,4,faculty,Engineering,campus_flyer
+U0344,4,masters_coursework,Public Health,campus_flyer
+U0345,4,masters_coursework,Engineering,class_promo
+U0346,4,masters_coursework,Engineering,social
+U0347,4,phd_thesis,Biology,social
+U0348,4,masters_coursework,Education,social
+U0349,4,phd_thesis,Economics,word_of_mouth
+U0350,4,masters_coursework,Psychology,campus_flyer
+U0351,4,masters_coursework,Computer Science,class_promo
+U0352,4,phd_thesis,Public Health,class_promo
+U0353,4,masters_coursework,Biology,campus_flyer
+U0354,4,phd_thesis,Education,library_workshop
+U0355,4,masters_coursework,Engineering,social
+U0356,4,masters_coursework,Biology,class_promo
+U0357,4,masters_coursework,Education,social
+U0358,4,masters_coursework,Engineering,word_of_mouth
+U0359,4,masters_coursework,Public Health,campus_flyer
+U0360,4,faculty,Engineering,library_workshop
+U0361,4,research_staff,Public Health,word_of_mouth
+U0362,4,masters_coursework,Engineering,campus_flyer
+U0363,4,masters_coursework,Engineering,class_promo
+U0364,4,faculty,Public Health,library_workshop
+U0365,4,masters_coursework,Public Health,class_promo
+U0366,4,research_staff,Computer Science,social
+U0367,4,masters_coursework,Public Health,class_promo
+U0368,4,masters_coursework,Computer Science,class_promo
+U0369,4,masters_coursework,Public Health,class_promo
+U0370,4,masters_coursework,Computer Science,class_promo
+U0371,4,masters_coursework,Computer Science,campus_flyer
+U0372,4,masters_coursework,Education,class_promo
+U0373,4,masters_coursework,Public Health,class_promo
+U0374,4,masters_coursework,Engineering,campus_flyer
+U0375,4,phd_thesis,Education,word_of_mouth
+U0376,4,research_staff,Engineering,word_of_mouth
+U0377,4,phd_thesis,Psychology,library_workshop
+U0378,4,research_staff,Computer Science,word_of_mouth
+U0379,4,masters_coursework,Economics,class_promo
+U0380,4,masters_coursework,Economics,class_promo
+U0381,4,phd_thesis,Computer Science,library_workshop
+U0382,4,phd_thesis,Engineering,library_workshop
+U0383,4,masters_coursework,Computer Science,campus_flyer
+U0384,4,masters_coursework,Computer Science,word_of_mouth
+U0385,4,masters_coursework,Economics,class_promo
+U0386,4,phd_thesis,Computer Science,library_workshop
+U0387,4,faculty,Economics,library_workshop
+U0388,4,masters_coursework,Engineering,class_promo
+U0389,4,masters_coursework,Education,class_promo
+U0390,4,masters_coursework,Public Health,class_promo
+U0391,4,masters_coursework,Psychology,class_promo
+U0392,4,masters_coursework,Economics,class_promo
+U0393,4,research_staff,Education,social
+U0394,4,phd_thesis,Public Health,word_of_mouth
+U0395,4,phd_thesis,Education,library_workshop
+U0396,4,masters_coursework,Public Health,class_promo
+U0397,4,research_staff,Computer Science,social
+U0398,4,phd_thesis,Computer Science,library_workshop
+U0399,4,research_staff,Engineering,word_of_mouth
+U0400,4,research_staff,Psychology,word_of_mouth
+U0401,4,research_staff,Public Health,word_of_mouth
+U0402,4,masters_coursework,Public Health,campus_flyer
+U0403,4,masters_coursework,Biology,class_promo
+U0404,4,masters_coursework,Public Health,campus_flyer
+U0405,4,masters_coursework,Economics,campus_flyer
+U0406,4,masters_coursework,Computer Science,class_promo
+U0407,4,phd_thesis,Computer Science,word_of_mouth
+U0408,4,masters_coursework,Psychology,class_promo
+U0409,4,masters_coursework,Psychology,class_promo
+U0410,4,masters_coursework,Biology,class_promo
+U0411,4,masters_coursework,Biology,class_promo
+U0412,4,phd_thesis,Education,library_workshop
+U0413,4,masters_coursework,Psychology,class_promo
+U0414,4,research_staff,Psychology,campus_flyer
+U0415,4,phd_thesis,Education,social
+U0416,4,masters_coursework,Engineering,class_promo
+U0417,4,phd_thesis,Biology,social
+U0418,4,masters_coursework,Biology,campus_flyer
+U0419,4,phd_thesis,Biology,library_workshop
+U0420,4,research_staff,Economics,library_workshop
+U0421,4,research_staff,Computer Science,campus_flyer
+U0422,4,faculty,Psychology,library_workshop
+U0423,4,masters_coursework,Public Health,word_of_mouth
+U0424,4,faculty,Economics,social
+U0425,4,masters_coursework,Computer Science,campus_flyer
+U0426,4,masters_coursework,Engineering,class_promo
+U0427,4,research_staff,Biology,word_of_mouth
+U0428,4,masters_coursework,Biology,campus_flyer
+U0429,4,research_staff,Computer Science,library_workshop
+U0430,4,faculty,Computer Science,campus_flyer
+U0431,4,masters_coursework,Economics,campus_flyer
+U0432,4,masters_coursework,Biology,word_of_mouth
+U0433,4,masters_coursework,Economics,class_promo
+U0434,4,research_staff,Education,library_workshop
+U0435,4,masters_coursework,Computer Science,social
+U0436,4,masters_coursework,Education,class_promo
+U0437,4,masters_coursework,Public Health,class_promo
+U0438,4,masters_coursework,Public Health,class_promo
+U0439,4,masters_coursework,Economics,social
+U0440,4,masters_coursework,Education,class_promo
+U0441,4,masters_coursework,Engineering,campus_flyer
+U0442,4,masters_coursework,Education,class_promo
+U0443,4,phd_thesis,Education,social
+U0444,4,research_staff,Computer Science,word_of_mouth
+U0445,4,faculty,Psychology,social
+U0446,4,masters_coursework,Economics,class_promo
+U0447,4,masters_coursework,Economics,class_promo
+U0448,4,masters_coursework,Biology,social
+U0449,4,masters_coursework,Public Health,class_promo
+U0450,4,masters_coursework,Psychology,class_promo
+U0451,4,masters_coursework,Economics,social
+U0452,4,masters_coursework,Public Health,campus_flyer
+U0453,4,phd_thesis,Public Health,word_of_mouth
+U0454,4,research_staff,Psychology,word_of_mouth
+U0455,4,masters_coursework,Public Health,campus_flyer
+U0456,4,masters_coursework,Engineering,class_promo
+U0457,4,masters_coursework,Psychology,class_promo
+U0458,4,phd_thesis,Biology,library_workshop
+U0459,4,masters_coursework,Psychology,social
+U0460,4,research_staff,Engineering,word_of_mouth
+U0461,4,masters_coursework,Engineering,social
+U0462,4,masters_coursework,Engineering,campus_flyer
+U0463,4,research_staff,Economics,social
+U0464,4,research_staff,Economics,library_workshop
+U0465,4,masters_coursework,Public Health,class_promo
+U0466,4,masters_coursework,Economics,class_promo
+U0467,4,research_staff,Engineering,social
+U0468,4,masters_coursework,Education,class_promo
+U0469,4,research_staff,Computer Science,library_workshop
+U0470,4,phd_thesis,Public Health,social
+U0471,4,masters_coursework,Psychology,class_promo
+U0472,4,masters_coursework,Engineering,class_promo
+U0473,4,faculty,Engineering,library_workshop
+U0474,4,research_staff,Engineering,campus_flyer
+U0475,4,masters_coursework,Psychology,campus_flyer
+U0476,4,phd_thesis,Computer Science,word_of_mouth
+U0477,4,masters_coursework,Public Health,class_promo
+U0478,4,phd_thesis,Computer Science,library_workshop
+U0479,4,research_staff,Public Health,campus_flyer
+U0480,4,masters_coursework,Public Health,social
+U0481,4,masters_coursework,Computer Science,class_promo
+U0482,4,masters_coursework,Economics,class_promo
+U0483,4,masters_coursework,Education,class_promo
+U0484,4,masters_coursework,Biology,social
+U0485,4,masters_coursework,Computer Science,class_promo
+U0486,4,masters_coursework,Computer Science,class_promo
+U0487,4,masters_coursework,Public Health,social
+U0488,4,masters_coursework,Psychology,class_promo
+U0489,4,masters_coursework,Public Health,social
+U0490,4,faculty,Biology,word_of_mouth
+U0491,4,masters_coursework,Psychology,social
+U0492,4,research_staff,Engineering,word_of_mouth
+U0493,4,masters_coursework,Education,class_promo
+U0494,4,phd_thesis,Psychology,word_of_mouth
+U0495,4,masters_coursework,Engineering,social
+U0496,4,masters_coursework,Psychology,word_of_mouth
+U0497,4,phd_thesis,Engineering,social
+U0498,4,masters_coursework,Engineering,class_promo
+U0499,4,masters_coursework,Engineering,campus_flyer
+U0500,4,phd_thesis,Engineering,word_of_mouth
+U0501,5,masters_coursework,Public Health,class_promo
+U0502,5,masters_coursework,Public Health,campus_flyer
+U0503,5,masters_coursework,Engineering,campus_flyer
+U0504,5,phd_thesis,Economics,library_workshop
+U0505,5,masters_coursework,Computer Science,class_promo
+U0506,5,masters_coursework,Education,class_promo
+U0507,5,masters_coursework,Economics,word_of_mouth
+U0508,5,masters_coursework,Engineering,class_promo
+U0509,5,research_staff,Computer Science,social
+U0510,5,masters_coursework,Economics,campus_flyer
+U0511,5,masters_coursework,Biology,campus_flyer
+U0512,5,masters_coursework,Public Health,class_promo
+U0513,5,research_staff,Education,word_of_mouth
+U0514,5,phd_thesis,Engineering,library_workshop
+U0515,5,research_staff,Computer Science,library_workshop
+U0516,5,faculty,Public Health,library_workshop
+U0517,5,masters_coursework,Engineering,class_promo
+U0518,5,research_staff,Education,library_workshop
+U0519,5,masters_coursework,Engineering,campus_flyer
+U0520,5,phd_thesis,Education,word_of_mouth
+U0521,5,masters_coursework,Education,class_promo
+U0522,5,faculty,Education,library_workshop
+U0523,5,masters_coursework,Engineering,campus_flyer
+U0524,5,masters_coursework,Public Health,class_promo
+U0525,5,masters_coursework,Public Health,campus_flyer
+U0526,5,masters_coursework,Economics,class_promo
+U0527,5,phd_thesis,Economics,word_of_mouth
+U0528,5,masters_coursework,Computer Science,class_promo
+U0529,5,masters_coursework,Economics,class_promo
+U0530,5,masters_coursework,Public Health,class_promo
+U0531,5,masters_coursework,Engineering,campus_flyer
+U0532,5,masters_coursework,Education,word_of_mouth
+U0533,5,phd_thesis,Computer Science,library_workshop
+U0534,5,masters_coursework,Education,class_promo
+U0535,5,phd_thesis,Public Health,word_of_mouth
+U0536,5,masters_coursework,Engineering,social
+U0537,5,masters_coursework,Engineering,campus_flyer
+U0538,5,masters_coursework,Biology,word_of_mouth
+U0539,5,masters_coursework,Psychology,social
+U0540,5,research_staff,Biology,library_workshop
+U0541,5,masters_coursework,Computer Science,class_promo
+U0542,5,phd_thesis,Biology,word_of_mouth
+U0543,5,faculty,Computer Science,library_workshop
+U0544,5,masters_coursework,Engineering,class_promo
+U0545,5,masters_coursework,Biology,campus_flyer
+U0546,5,masters_coursework,Engineering,campus_flyer
+U0547,5,phd_thesis,Education,library_workshop
+U0548,5,research_staff,Public Health,library_workshop
+U0549,5,phd_thesis,Biology,library_workshop
+U0550,5,masters_coursework,Psychology,class_promo
+U0551,5,masters_coursework,Engineering,class_promo
+U0552,5,masters_coursework,Biology,campus_flyer
+U0553,5,masters_coursework,Computer Science,class_promo
+U0554,5,research_staff,Psychology,word_of_mouth
+U0555,5,phd_thesis,Biology,word_of_mouth
+U0556,5,phd_thesis,Public Health,word_of_mouth
+U0557,5,masters_coursework,Computer Science,campus_flyer
+U0558,5,phd_thesis,Biology,word_of_mouth
+U0559,5,masters_coursework,Public Health,class_promo
+U0560,5,masters_coursework,Biology,campus_flyer
+U0561,5,masters_coursework,Computer Science,campus_flyer
+U0562,5,masters_coursework,Economics,campus_flyer
+U0563,5,research_staff,Psychology,word_of_mouth
+U0564,5,masters_coursework,Education,class_promo
+U0565,5,masters_coursework,Engineering,class_promo
+U0566,5,masters_coursework,Public Health,class_promo
+U0567,5,masters_coursework,Psychology,class_promo
+U0568,5,phd_thesis,Computer Science,library_workshop
+U0569,5,masters_coursework,Economics,campus_flyer
+U0570,5,masters_coursework,Engineering,class_promo
+U0571,5,masters_coursework,Biology,campus_flyer
+U0572,5,research_staff,Engineering,word_of_mouth
+U0573,5,masters_coursework,Education,social
+U0574,5,masters_coursework,Computer Science,class_promo
+U0575,5,masters_coursework,Public Health,class_promo
+U0576,5,masters_coursework,Engineering,campus_flyer
+U0577,5,phd_thesis,Biology,library_workshop
+U0578,5,masters_coursework,Public Health,social
+U0579,5,masters_coursework,Psychology,social
+U0580,5,masters_coursework,Public Health,campus_flyer
+U0581,5,masters_coursework,Economics,campus_flyer
+U0582,5,research_staff,Biology,word_of_mouth
+U0583,5,masters_coursework,Computer Science,social
+U0584,5,research_staff,Engineering,word_of_mouth
+U0585,5,masters_coursework,Public Health,class_promo
+U0586,5,phd_thesis,Public Health,library_workshop
+U0587,5,masters_coursework,Education,campus_flyer
+U0588,5,masters_coursework,Biology,class_promo
+U0589,5,masters_coursework,Education,class_promo
+U0590,5,masters_coursework,Education,campus_flyer
+U0591,5,masters_coursework,Engineering,campus_flyer
+U0592,5,masters_coursework,Engineering,campus_flyer
+U0593,5,research_staff,Psychology,word_of_mouth
+U0594,5,masters_coursework,Computer Science,class_promo
+U0595,5,research_staff,Engineering,word_of_mouth
+U0596,5,research_staff,Education,word_of_mouth
+U0597,5,phd_thesis,Public Health,library_workshop
+U0598,5,masters_coursework,Engineering,campus_flyer
+U0599,5,masters_coursework,Economics,class_promo
+U0600,5,masters_coursework,Public Health,class_promo
+U0601,5,research_staff,Public Health,word_of_mouth
+U0602,5,masters_coursework,Biology,campus_flyer
+U0603,5,research_staff,Psychology,library_workshop
+U0604,5,faculty,Psychology,word_of_mouth
+U0605,5,masters_coursework,Public Health,social
+U0606,5,masters_coursework,Psychology,campus_flyer
+U0607,5,phd_thesis,Computer Science,word_of_mouth
+U0608,5,masters_coursework,Psychology,campus_flyer
+U0609,5,masters_coursework,Computer Science,campus_flyer
+U0610,5,masters_coursework,Economics,word_of_mouth
+U0611,5,masters_coursework,Engineering,campus_flyer
+U0612,5,masters_coursework,Psychology,social
+U0613,5,masters_coursework,Engineering,class_promo
+U0614,5,faculty,Public Health,word_of_mouth
+U0615,5,masters_coursework,Psychology,class_promo
+U0616,5,masters_coursework,Computer Science,class_promo
+U0617,5,masters_coursework,Public Health,class_promo
+U0618,5,phd_thesis,Economics,social
+U0619,5,faculty,Education,library_workshop
+U0620,5,masters_coursework,Computer Science,class_promo
+U0621,5,masters_coursework,Engineering,campus_flyer
+U0622,5,masters_coursework,Public Health,social
+U0623,5,masters_coursework,Biology,class_promo
+U0624,5,phd_thesis,Education,library_workshop
+U0625,5,masters_coursework,Education,campus_flyer
+U0626,5,masters_coursework,Economics,class_promo
+U0627,5,research_staff,Engineering,library_workshop
+U0628,5,research_staff,Biology,library_workshop
+U0629,5,masters_coursework,Biology,class_promo
+U0630,5,masters_coursework,Engineering,class_promo
+U0631,5,masters_coursework,Public Health,class_promo
+U0632,5,masters_coursework,Engineering,social
+U0633,5,masters_coursework,Computer Science,class_promo
+U0634,5,faculty,Biology,campus_flyer
+U0635,5,faculty,Education,library_workshop
+U0636,5,masters_coursework,Psychology,class_promo
+U0637,5,phd_thesis,Education,library_workshop
+U0638,5,masters_coursework,Psychology,class_promo
+U0639,5,masters_coursework,Economics,campus_flyer
+U0640,5,research_staff,Education,word_of_mouth
+U0641,5,phd_thesis,Psychology,library_workshop
+U0642,5,masters_coursework,Economics,class_promo
+U0643,5,research_staff,Economics,word_of_mouth
+U0644,5,research_staff,Public Health,social
+U0645,5,phd_thesis,Engineering,social
+U0646,5,phd_thesis,Economics,word_of_mouth
+U0647,5,phd_thesis,Economics,library_workshop
+U0648,5,masters_coursework,Computer Science,campus_flyer
+U0649,5,phd_thesis,Computer Science,social
+U0650,5,masters_coursework,Psychology,class_promo
+U0651,5,masters_coursework,Biology,class_promo
+U0652,5,research_staff,Computer Science,word_of_mouth
+U0653,5,masters_coursework,Economics,class_promo
+U0654,5,faculty,Education,word_of_mouth
+U0655,5,masters_coursework,Engineering,class_promo
+U0656,5,masters_coursework,Education,word_of_mouth
+U0657,5,masters_coursework,Economics,class_promo
+U0658,5,research_staff,Computer Science,social
+U0659,5,masters_coursework,Engineering,campus_flyer
+U0660,5,masters_coursework,Biology,class_promo
+U0661,5,masters_coursework,Computer Science,class_promo
+U0662,5,masters_coursework,Economics,class_promo
+U0663,5,masters_coursework,Computer Science,class_promo
+U0664,5,masters_coursework,Computer Science,class_promo
+U0665,5,masters_coursework,Public Health,class_promo
+U0666,5,masters_coursework,Economics,campus_flyer
+U0667,5,research_staff,Public Health,word_of_mouth
+U0668,5,research_staff,Education,library_workshop
+U0669,5,masters_coursework,Engineering,class_promo
+U0670,5,masters_coursework,Engineering,class_promo
+U0671,5,faculty,Biology,library_workshop
+U0672,5,masters_coursework,Engineering,class_promo
+U0673,5,masters_coursework,Public Health,social
+U0674,5,masters_coursework,Public Health,social
+U0675,5,masters_coursework,Psychology,class_promo
+U0676,5,masters_coursework,Engineering,class_promo
+U0677,5,masters_coursework,Education,social
+U0678,5,masters_coursework,Education,word_of_mouth
+U0679,5,masters_coursework,Psychology,class_promo
+U0680,5,research_staff,Computer Science,campus_flyer
+U0681,6,masters_coursework,Psychology,class_promo
+U0682,6,masters_coursework,Computer Science,social
+U0683,6,masters_coursework,Biology,class_promo
+U0684,6,masters_coursework,Engineering,campus_flyer
+U0685,6,research_staff,Computer Science,social
+U0686,6,phd_thesis,Psychology,library_workshop
+U0687,6,masters_coursework,Public Health,class_promo
+U0688,6,masters_coursework,Education,class_promo
+U0689,6,phd_thesis,Economics,social
+U0690,6,masters_coursework,Engineering,class_promo
+U0691,6,masters_coursework,Computer Science,campus_flyer
+U0692,6,masters_coursework,Psychology,campus_flyer
+U0693,6,research_staff,Psychology,social
+U0694,6,phd_thesis,Public Health,word_of_mouth
+U0695,6,masters_coursework,Education,campus_flyer
+U0696,6,masters_coursework,Economics,campus_flyer
+U0697,6,faculty,Economics,library_workshop
+U0698,6,masters_coursework,Engineering,class_promo
+U0699,6,masters_coursework,Biology,campus_flyer
+U0700,6,faculty,Engineering,social
+U0701,6,masters_coursework,Education,class_promo
+U0702,6,masters_coursework,Psychology,social
+U0703,6,masters_coursework,Public Health,class_promo
+U0704,6,masters_coursework,Psychology,campus_flyer
+U0705,6,masters_coursework,Economics,class_promo
+U0706,6,masters_coursework,Public Health,word_of_mouth
+U0707,6,masters_coursework,Biology,social
+U0708,6,phd_thesis,Public Health,social
+U0709,6,masters_coursework,Computer Science,class_promo
+U0710,6,masters_coursework,Economics,class_promo
+U0711,6,research_staff,Psychology,word_of_mouth
+U0712,6,masters_coursework,Public Health,campus_flyer
+U0713,6,masters_coursework,Economics,campus_flyer
+U0714,6,masters_coursework,Biology,social
+U0715,6,masters_coursework,Economics,class_promo
+U0716,6,masters_coursework,Computer Science,social
+U0717,6,masters_coursework,Education,campus_flyer
+U0718,6,phd_thesis,Education,word_of_mouth
+U0719,6,masters_coursework,Biology,campus_flyer
+U0720,6,masters_coursework,Education,social
+U0721,6,masters_coursework,Public Health,class_promo
+U0722,6,masters_coursework,Economics,class_promo
+U0723,6,masters_coursework,Public Health,word_of_mouth
+U0724,6,masters_coursework,Biology,class_promo
+U0725,6,masters_coursework,Engineering,class_promo
+U0726,6,research_staff,Computer Science,social
+U0727,6,masters_coursework,Public Health,class_promo
+U0728,6,research_staff,Computer Science,library_workshop
+U0729,6,masters_coursework,Biology,class_promo
+U0730,6,masters_coursework,Economics,social
+U0731,6,masters_coursework,Engineering,class_promo
+U0732,6,masters_coursework,Economics,campus_flyer
+U0733,6,faculty,Public Health,library_workshop
+U0734,6,research_staff,Engineering,social
+U0735,6,masters_coursework,Psychology,campus_flyer
+U0736,6,phd_thesis,Computer Science,word_of_mouth
+U0737,6,faculty,Computer Science,library_workshop
+U0738,6,faculty,Computer Science,word_of_mouth
+U0739,6,masters_coursework,Engineering,class_promo
+U0740,6,masters_coursework,Engineering,campus_flyer
+U0741,6,masters_coursework,Biology,campus_flyer
+U0742,6,faculty,Public Health,campus_flyer
+U0743,6,phd_thesis,Engineering,class_promo
+U0744,6,masters_coursework,Engineering,campus_flyer
+U0745,6,masters_coursework,Engineering,class_promo
+U0746,6,masters_coursework,Engineering,campus_flyer
+U0747,6,masters_coursework,Economics,class_promo
+U0748,6,masters_coursework,Economics,class_promo
+U0749,6,masters_coursework,Computer Science,class_promo
+U0750,6,phd_thesis,Biology,library_workshop
+U0751,6,masters_coursework,Economics,class_promo
+U0752,6,masters_coursework,Public Health,campus_flyer
+U0753,6,masters_coursework,Computer Science,class_promo
+U0754,6,masters_coursework,Biology,campus_flyer
+U0755,6,faculty,Public Health,library_workshop
+U0756,6,masters_coursework,Education,campus_flyer
+U0757,6,masters_coursework,Education,campus_flyer
+U0758,6,masters_coursework,Public Health,social
+U0759,6,masters_coursework,Biology,class_promo
+U0760,6,masters_coursework,Education,class_promo
+U0761,6,masters_coursework,Engineering,class_promo
+U0762,6,masters_coursework,Engineering,campus_flyer
+U0763,6,masters_coursework,Psychology,class_promo
+U0764,6,phd_thesis,Biology,word_of_mouth
+U0765,6,phd_thesis,Biology,library_workshop
+U0766,6,research_staff,Psychology,library_workshop
+U0767,6,research_staff,Engineering,social
+U0768,6,research_staff,Engineering,library_workshop
+U0769,6,masters_coursework,Psychology,class_promo
+U0770,6,masters_coursework,Engineering,campus_flyer
+U0771,6,phd_thesis,Computer Science,library_workshop
+U0772,6,masters_coursework,Education,social
+U0773,6,masters_coursework,Computer Science,campus_flyer
+U0774,6,phd_thesis,Education,word_of_mouth
+U0775,6,research_staff,Public Health,social
+U0776,6,masters_coursework,Engineering,class_promo
+U0777,6,masters_coursework,Engineering,word_of_mouth
+U0778,6,research_staff,Biology,word_of_mouth
+U0779,6,phd_thesis,Education,library_workshop
+U0780,6,masters_coursework,Education,class_promo
+U0781,6,phd_thesis,Biology,library_workshop
+U0782,6,masters_coursework,Computer Science,class_promo
+U0783,6,phd_thesis,Public Health,word_of_mouth
+U0784,6,masters_coursework,Economics,social
+U0785,6,faculty,Psychology,library_workshop
+U0786,6,masters_coursework,Psychology,class_promo
+U0787,6,masters_coursework,Economics,word_of_mouth
+U0788,6,masters_coursework,Biology,class_promo
+U0789,6,phd_thesis,Engineering,social
+U0790,6,masters_coursework,Psychology,class_promo
+U0791,6,masters_coursework,Computer Science,class_promo
+U0792,6,masters_coursework,Economics,class_promo
+U0793,6,masters_coursework,Computer Science,campus_flyer
+U0794,6,masters_coursework,Computer Science,campus_flyer
+U0795,6,phd_thesis,Computer Science,word_of_mouth
+U0796,6,faculty,Economics,library_workshop
+U0797,6,masters_coursework,Computer Science,word_of_mouth
+U0798,6,masters_coursework,Education,class_promo
+U0799,6,masters_coursework,Education,class_promo
+U0800,6,phd_thesis,Engineering,library_workshop
+U0801,6,research_staff,Computer Science,word_of_mouth
+U0802,6,masters_coursework,Psychology,class_promo
+U0803,6,masters_coursework,Public Health,class_promo
+U0804,6,masters_coursework,Psychology,social
+U0805,6,research_staff,Biology,library_workshop
+U0806,6,masters_coursework,Education,class_promo
+U0807,6,masters_coursework,Psychology,campus_flyer
+U0808,6,masters_coursework,Public Health,class_promo
+U0809,6,masters_coursework,Computer Science,social
+U0810,6,masters_coursework,Biology,class_promo
+U0811,6,phd_thesis,Economics,social
+U0812,6,masters_coursework,Engineering,campus_flyer
+U0813,6,masters_coursework,Education,campus_flyer
+U0814,6,masters_coursework,Public Health,class_promo
+U0815,6,research_staff,Psychology,word_of_mouth
+U0816,6,masters_coursework,Education,social
+U0817,6,masters_coursework,Engineering,word_of_mouth
+U0818,6,masters_coursework,Engineering,campus_flyer
+U0819,6,masters_coursework,Public Health,class_promo
+U0820,6,masters_coursework,Public Health,class_promo
+U0821,6,masters_coursework,Computer Science,campus_flyer
+U0822,6,masters_coursework,Engineering,social
+U0823,6,phd_thesis,Economics,word_of_mouth
+U0824,6,phd_thesis,Psychology,word_of_mouth
+U0825,6,masters_coursework,Education,word_of_mouth
+U0826,6,masters_coursework,Public Health,class_promo
+U0827,6,phd_thesis,Public Health,word_of_mouth
+U0828,6,masters_coursework,Computer Science,class_promo
+U0829,6,masters_coursework,Economics,class_promo
+U0830,6,masters_coursework,Engineering,campus_flyer
+U0831,6,faculty,Computer Science,word_of_mouth
+U0832,6,phd_thesis,Biology,library_workshop
+U0833,6,masters_coursework,Computer Science,class_promo
+U0834,6,masters_coursework,Engineering,class_promo
+U0835,6,masters_coursework,Psychology,campus_flyer
+U0836,6,masters_coursework,Psychology,class_promo
+U0837,6,phd_thesis,Education,library_workshop
+U0838,6,faculty,Public Health,social
+U0839,6,masters_coursework,Computer Science,campus_flyer
+U0840,6,faculty,Public Health,library_workshop
+U0841,6,research_staff,Economics,word_of_mouth
+U0842,6,masters_coursework,Psychology,class_promo
+U0843,6,masters_coursework,Public Health,campus_flyer
+U0844,6,research_staff,Computer Science,library_workshop
+U0845,6,masters_coursework,Education,class_promo
+U0846,6,masters_coursework,Public Health,class_promo
+U0847,6,faculty,Engineering,library_workshop
+U0848,6,masters_coursework,Public Health,class_promo
+U0849,6,masters_coursework,Education,class_promo
+U0850,6,masters_coursework,Biology,campus_flyer
+U0851,6,masters_coursework,Biology,social
+U0852,6,masters_coursework,Engineering,campus_flyer
+U0853,6,faculty,Biology,library_workshop
+U0854,6,faculty,Economics,social
+U0855,6,masters_coursework,Psychology,campus_flyer
+U0856,6,masters_coursework,Psychology,campus_flyer
+U0857,6,masters_coursework,Economics,social
+U0858,6,masters_coursework,Biology,campus_flyer
+U0859,6,masters_coursework,Biology,class_promo
+U0860,6,phd_thesis,Engineering,word_of_mouth
+U0861,6,masters_coursework,Education,class_promo
+U0862,6,phd_thesis,Economics,word_of_mouth
+U0863,6,masters_coursework,Education,class_promo
+U0864,6,research_staff,Economics,library_workshop
+U0865,6,phd_thesis,Computer Science,library_workshop
+U0866,6,phd_thesis,Computer Science,library_workshop
+U0867,6,masters_coursework,Education,class_promo
+U0868,6,masters_coursework,Biology,class_promo
+U0869,6,masters_coursework,Psychology,campus_flyer
+U0870,6,masters_coursework,Biology,campus_flyer
+U0871,6,masters_coursework,Computer Science,class_promo
+U0872,6,masters_coursework,Biology,campus_flyer
+U0873,6,masters_coursework,Education,class_promo
+U0874,6,masters_coursework,Public Health,class_promo
+U0875,6,masters_coursework,Computer Science,class_promo
+U0876,6,masters_coursework,Education,class_promo
+U0877,6,masters_coursework,Engineering,word_of_mouth
+U0878,6,research_staff,Biology,word_of_mouth
+U0879,6,masters_coursework,Engineering,class_promo
+U0880,6,masters_coursework,Computer Science,campus_flyer
+U0881,6,masters_coursework,Education,campus_flyer
+U0882,6,research_staff,Education,library_workshop
+U0883,6,masters_coursework,Biology,campus_flyer
+U0884,6,masters_coursework,Computer Science,social
+U0885,6,masters_coursework,Engineering,class_promo
+U0886,6,masters_coursework,Psychology,campus_flyer
+U0887,6,masters_coursework,Public Health,class_promo
+U0888,6,masters_coursework,Education,campus_flyer
+U0889,6,masters_coursework,Biology,class_promo
+U0890,6,research_staff,Education,word_of_mouth
+U0891,7,masters_coursework,Psychology,campus_flyer
+U0892,7,phd_thesis,Biology,word_of_mouth
+U0893,7,masters_coursework,Psychology,campus_flyer
+U0894,7,research_staff,Economics,word_of_mouth
+U0895,7,masters_coursework,Engineering,campus_flyer
+U0896,7,masters_coursework,Biology,word_of_mouth
+U0897,7,masters_coursework,Public Health,class_promo
+U0898,7,masters_coursework,Education,social
+U0899,7,masters_coursework,Public Health,class_promo
+U0900,7,phd_thesis,Computer Science,class_promo
+U0901,7,faculty,Biology,campus_flyer
+U0902,7,faculty,Economics,library_workshop
+U0903,7,masters_coursework,Biology,campus_flyer
+U0904,7,phd_thesis,Biology,word_of_mouth
+U0905,7,masters_coursework,Public Health,campus_flyer
+U0906,7,phd_thesis,Psychology,word_of_mouth
+U0907,7,masters_coursework,Computer Science,class_promo
+U0908,7,masters_coursework,Psychology,class_promo
+U0909,7,research_staff,Psychology,word_of_mouth
+U0910,7,phd_thesis,Biology,word_of_mouth
+U0911,7,masters_coursework,Public Health,campus_flyer
+U0912,7,masters_coursework,Economics,social
+U0913,7,masters_coursework,Psychology,class_promo
+U0914,7,masters_coursework,Engineering,campus_flyer
+U0915,7,research_staff,Education,word_of_mouth
+U0916,7,masters_coursework,Education,class_promo
+U0917,7,phd_thesis,Engineering,class_promo
+U0918,7,masters_coursework,Biology,class_promo
+U0919,7,masters_coursework,Biology,social
+U0920,7,masters_coursework,Biology,class_promo
+U0921,7,masters_coursework,Engineering,class_promo
+U0922,7,faculty,Public Health,library_workshop
+U0923,7,masters_coursework,Public Health,class_promo
+U0924,7,masters_coursework,Biology,campus_flyer
+U0925,7,masters_coursework,Computer Science,class_promo
+U0926,7,masters_coursework,Education,campus_flyer
+U0927,7,masters_coursework,Biology,class_promo
+U0928,7,masters_coursework,Engineering,campus_flyer
+U0929,7,masters_coursework,Economics,class_promo
+U0930,7,research_staff,Education,word_of_mouth
+U0931,7,masters_coursework,Biology,class_promo
+U0932,7,masters_coursework,Psychology,social
+U0933,7,masters_coursework,Biology,word_of_mouth
+U0934,7,masters_coursework,Education,class_promo
+U0935,7,phd_thesis,Engineering,library_workshop
+U0936,7,faculty,Education,library_workshop
+U0937,7,masters_coursework,Public Health,class_promo
+U0938,7,research_staff,Engineering,word_of_mouth
+U0939,7,masters_coursework,Biology,campus_flyer
+U0940,7,masters_coursework,Economics,class_promo
+U0941,7,masters_coursework,Computer Science,class_promo
+U0942,7,phd_thesis,Education,library_workshop
+U0943,7,phd_thesis,Economics,word_of_mouth
+U0944,7,phd_thesis,Public Health,library_workshop
+U0945,7,masters_coursework,Computer Science,class_promo
+U0946,7,research_staff,Computer Science,library_workshop
+U0947,7,research_staff,Education,word_of_mouth
+U0948,7,research_staff,Psychology,word_of_mouth
+U0949,7,masters_coursework,Education,social
+U0950,7,masters_coursework,Public Health,campus_flyer
+U0951,7,masters_coursework,Psychology,class_promo
+U0952,7,phd_thesis,Biology,library_workshop
+U0953,7,research_staff,Economics,social
+U0954,7,phd_thesis,Computer Science,library_workshop
+U0955,7,masters_coursework,Economics,class_promo
+U0956,7,masters_coursework,Psychology,campus_flyer
+U0957,7,masters_coursework,Biology,campus_flyer
+U0958,7,masters_coursework,Economics,campus_flyer
+U0959,7,masters_coursework,Public Health,campus_flyer
+U0960,7,masters_coursework,Education,campus_flyer
+U0961,7,masters_coursework,Psychology,class_promo
+U0962,7,masters_coursework,Economics,class_promo
+U0963,7,masters_coursework,Education,class_promo
+U0964,7,faculty,Computer Science,word_of_mouth
+U0965,7,masters_coursework,Biology,campus_flyer
+U0966,7,phd_thesis,Psychology,word_of_mouth
+U0967,7,masters_coursework,Public Health,word_of_mouth
+U0968,7,masters_coursework,Education,social
+U0969,7,masters_coursework,Education,class_promo
+U0970,7,masters_coursework,Engineering,campus_flyer
+U0971,7,masters_coursework,Engineering,campus_flyer
+U0972,7,masters_coursework,Public Health,class_promo
+U0973,7,masters_coursework,Public Health,class_promo
+U0974,7,research_staff,Psychology,word_of_mouth
+U0975,7,masters_coursework,Psychology,social
+U0976,7,phd_thesis,Engineering,social
+U0977,7,masters_coursework,Engineering,class_promo
+U0978,7,faculty,Engineering,social
+U0979,7,research_staff,Psychology,library_workshop
+U0980,7,masters_coursework,Engineering,class_promo
+U0981,7,masters_coursework,Public Health,campus_flyer
+U0982,7,phd_thesis,Psychology,word_of_mouth
+U0983,7,research_staff,Biology,library_workshop
+U0984,7,masters_coursework,Computer Science,class_promo
+U0985,7,masters_coursework,Education,class_promo
+U0986,7,phd_thesis,Computer Science,word_of_mouth
+U0987,7,masters_coursework,Engineering,class_promo
+U0988,7,research_staff,Psychology,library_workshop
+U0989,7,masters_coursework,Biology,class_promo
+U0990,7,phd_thesis,Engineering,social
+U0991,7,research_staff,Economics,library_workshop
+U0992,7,masters_coursework,Computer Science,class_promo
+U0993,7,masters_coursework,Education,campus_flyer
+U0994,7,phd_thesis,Psychology,social
+U0995,7,masters_coursework,Biology,class_promo
+U0996,7,research_staff,Engineering,library_workshop
+U0997,7,masters_coursework,Psychology,campus_flyer
+U0998,7,masters_coursework,Public Health,campus_flyer
+U0999,7,phd_thesis,Computer Science,word_of_mouth
+U1000,7,masters_coursework,Economics,class_promo
+U1001,7,masters_coursework,Biology,class_promo
+U1002,7,masters_coursework,Education,campus_flyer
+U1003,7,phd_thesis,Biology,word_of_mouth
+U1004,7,phd_thesis,Engineering,word_of_mouth
+U1005,7,masters_coursework,Economics,class_promo
+U1006,7,masters_coursework,Public Health,class_promo
+U1007,7,phd_thesis,Public Health,class_promo
+U1008,7,phd_thesis,Economics,social
+U1009,7,masters_coursework,Biology,campus_flyer
+U1010,7,masters_coursework,Computer Science,class_promo
+U1011,7,masters_coursework,Engineering,class_promo
+U1012,7,masters_coursework,Psychology,class_promo
+U1013,7,masters_coursework,Engineering,campus_flyer
+U1014,7,masters_coursework,Psychology,campus_flyer
+U1015,7,phd_thesis,Economics,library_workshop
+U1016,7,research_staff,Public Health,social
+U1017,7,masters_coursework,Education,campus_flyer
+U1018,7,phd_thesis,Public Health,social
+U1019,7,masters_coursework,Public Health,campus_flyer
+U1020,7,masters_coursework,Computer Science,campus_flyer
+U1021,7,masters_coursework,Economics,campus_flyer
+U1022,7,masters_coursework,Psychology,campus_flyer
+U1023,7,masters_coursework,Computer Science,class_promo
+U1024,7,masters_coursework,Education,social
+U1025,7,masters_coursework,Psychology,class_promo
+U1026,7,masters_coursework,Economics,class_promo
+U1027,7,masters_coursework,Economics,class_promo
+U1028,7,phd_thesis,Computer Science,library_workshop
+U1029,7,masters_coursework,Education,class_promo
+U1030,7,masters_coursework,Public Health,class_promo
+U1031,7,masters_coursework,Psychology,campus_flyer
+U1032,7,masters_coursework,Public Health,class_promo
+U1033,7,masters_coursework,Economics,campus_flyer
+U1034,7,masters_coursework,Computer Science,class_promo
+U1035,7,masters_coursework,Psychology,social
+U1036,7,masters_coursework,Biology,campus_flyer
+U1037,7,masters_coursework,Public Health,campus_flyer
+U1038,7,phd_thesis,Psychology,social
+U1039,7,masters_coursework,Biology,social
+U1040,7,faculty,Economics,word_of_mouth
+U1041,7,masters_coursework,Biology,class_promo
+U1042,7,faculty,Psychology,library_workshop
+U1043,7,masters_coursework,Psychology,campus_flyer
+U1044,7,masters_coursework,Education,social
+U1045,7,phd_thesis,Biology,library_workshop
+U1046,7,faculty,Computer Science,library_workshop
+U1047,7,masters_coursework,Computer Science,word_of_mouth
+U1048,7,masters_coursework,Psychology,social
+U1049,7,masters_coursework,Psychology,class_promo
+U1050,7,masters_coursework,Public Health,class_promo
+U1051,7,phd_thesis,Economics,word_of_mouth
+U1052,7,masters_coursework,Education,campus_flyer
+U1053,7,masters_coursework,Engineering,word_of_mouth
+U1054,7,masters_coursework,Computer Science,class_promo
+U1055,7,masters_coursework,Psychology,class_promo
+U1056,7,masters_coursework,Engineering,campus_flyer
+U1057,7,phd_thesis,Economics,word_of_mouth
+U1058,7,faculty,Public Health,word_of_mouth
+U1059,7,masters_coursework,Public Health,campus_flyer
+U1060,7,masters_coursework,Biology,campus_flyer
+U1061,7,masters_coursework,Public Health,class_promo
+U1062,7,masters_coursework,Education,class_promo
+U1063,7,masters_coursework,Psychology,social
+U1064,7,research_staff,Education,word_of_mouth
+U1065,7,masters_coursework,Public Health,social
+U1066,7,masters_coursework,Psychology,word_of_mouth
+U1067,7,research_staff,Economics,word_of_mouth
+U1068,7,masters_coursework,Computer Science,campus_flyer
+U1069,7,research_staff,Psychology,social
+U1070,7,masters_coursework,Psychology,class_promo
+U1071,7,phd_thesis,Education,class_promo
+U1072,7,phd_thesis,Biology,library_workshop
+U1073,7,masters_coursework,Economics,social
+U1074,7,masters_coursework,Economics,campus_flyer
+U1075,7,phd_thesis,Computer Science,library_workshop
+U1076,7,masters_coursework,Education,class_promo
+U1077,7,phd_thesis,Biology,word_of_mouth
+U1078,7,research_staff,Biology,library_workshop
+U1079,7,masters_coursework,Biology,word_of_mouth
+U1080,7,masters_coursework,Economics,campus_flyer
+U1081,7,masters_coursework,Public Health,class_promo
+U1082,7,masters_coursework,Engineering,social
+U1083,7,research_staff,Computer Science,word_of_mouth
+U1084,7,masters_coursework,Engineering,word_of_mouth
+U1085,7,research_staff,Computer Science,word_of_mouth
+U1086,7,masters_coursework,Biology,class_promo
+U1087,7,masters_coursework,Biology,campus_flyer
+U1088,7,research_staff,Computer Science,library_workshop
+U1089,7,masters_coursework,Psychology,class_promo
+U1090,7,research_staff,Biology,word_of_mouth
+U1091,7,research_staff,Psychology,campus_flyer
+U1092,7,masters_coursework,Engineering,campus_flyer
+U1093,7,masters_coursework,Education,campus_flyer
+U1094,7,masters_coursework,Economics,class_promo
+U1095,7,masters_coursework,Education,class_promo
+U1096,7,masters_coursework,Biology,class_promo
+U1097,7,faculty,Psychology,word_of_mouth
+U1098,7,masters_coursework,Public Health,class_promo
+U1099,7,phd_thesis,Education,library_workshop
+U1100,7,masters_coursework,Economics,class_promo
+U1101,7,masters_coursework,Engineering,social
+U1102,7,masters_coursework,Engineering,class_promo
+U1103,7,masters_coursework,Psychology,social
+U1104,7,masters_coursework,Economics,campus_flyer
+U1105,7,masters_coursework,Computer Science,social
+U1106,7,masters_coursework,Education,campus_flyer
+U1107,7,masters_coursework,Psychology,campus_flyer
+U1108,7,faculty,Biology,library_workshop
+U1109,7,masters_coursework,Biology,class_promo
+U1110,7,masters_coursework,Education,class_promo
+U1111,7,research_staff,Biology,word_of_mouth
+U1112,7,phd_thesis,Psychology,word_of_mouth
+U1113,7,masters_coursework,Computer Science,campus_flyer
+U1114,7,masters_coursework,Biology,class_promo
+U1115,7,masters_coursework,Biology,class_promo
+U1116,7,research_staff,Engineering,library_workshop
+U1117,7,masters_coursework,Computer Science,class_promo
+U1118,7,masters_coursework,Computer Science,campus_flyer
+U1119,7,masters_coursework,Computer Science,campus_flyer
+U1120,7,masters_coursework,Computer Science,class_promo
+U1121,7,masters_coursework,Psychology,campus_flyer
+U1122,7,faculty,Education,campus_flyer
+U1123,7,masters_coursework,Computer Science,campus_flyer
+U1124,7,masters_coursework,Public Health,campus_flyer
+U1125,7,phd_thesis,Psychology,social
+U1126,7,masters_coursework,Computer Science,class_promo
+U1127,7,masters_coursework,Education,campus_flyer
+U1128,7,faculty,Psychology,word_of_mouth
+U1129,7,masters_coursework,Biology,campus_flyer
+U1130,7,research_staff,Public Health,social
+U1131,8,masters_coursework,Public Health,class_promo
+U1132,8,masters_coursework,Public Health,campus_flyer
+U1133,8,masters_coursework,Education,campus_flyer
+U1134,8,masters_coursework,Biology,class_promo
+U1135,8,phd_thesis,Psychology,word_of_mouth
+U1136,8,masters_coursework,Economics,class_promo
+U1137,8,masters_coursework,Economics,campus_flyer
+U1138,8,research_staff,Computer Science,social
+U1139,8,masters_coursework,Economics,campus_flyer
+U1140,8,masters_coursework,Economics,class_promo
+U1141,8,masters_coursework,Public Health,social
+U1142,8,phd_thesis,Public Health,class_promo
+U1143,8,masters_coursework,Engineering,social
+U1144,8,masters_coursework,Biology,class_promo
+U1145,8,masters_coursework,Education,class_promo
+U1146,8,masters_coursework,Psychology,social
+U1147,8,masters_coursework,Engineering,campus_flyer
+U1148,8,masters_coursework,Computer Science,class_promo
+U1149,8,masters_coursework,Public Health,social
+U1150,8,research_staff,Engineering,library_workshop
+U1151,8,masters_coursework,Engineering,campus_flyer
+U1152,8,phd_thesis,Psychology,library_workshop
+U1153,8,research_staff,Engineering,campus_flyer
+U1154,8,faculty,Psychology,campus_flyer
+U1155,8,masters_coursework,Education,class_promo
+U1156,8,masters_coursework,Education,class_promo
+U1157,8,phd_thesis,Psychology,word_of_mouth
+U1158,8,research_staff,Economics,social
+U1159,8,phd_thesis,Computer Science,library_workshop
+U1160,8,phd_thesis,Education,word_of_mouth
+U1161,8,research_staff,Economics,word_of_mouth
+U1162,8,masters_coursework,Computer Science,word_of_mouth
+U1163,8,masters_coursework,Economics,campus_flyer
+U1164,8,phd_thesis,Education,library_workshop
+U1165,8,phd_thesis,Biology,library_workshop
+U1166,8,masters_coursework,Economics,campus_flyer
+U1167,8,masters_coursework,Engineering,social
+U1168,8,phd_thesis,Public Health,word_of_mouth
+U1169,8,masters_coursework,Computer Science,class_promo
+U1170,8,masters_coursework,Education,class_promo
+U1171,8,masters_coursework,Psychology,campus_flyer
+U1172,8,research_staff,Computer Science,campus_flyer
+U1173,8,masters_coursework,Public Health,class_promo
+U1174,8,masters_coursework,Economics,class_promo
+U1175,8,masters_coursework,Biology,class_promo
+U1176,8,masters_coursework,Economics,class_promo
+U1177,8,faculty,Engineering,word_of_mouth
+U1178,8,masters_coursework,Public Health,class_promo
+U1179,8,masters_coursework,Public Health,class_promo
+U1180,8,phd_thesis,Computer Science,word_of_mouth
+U1181,8,masters_coursework,Education,class_promo
+U1182,8,masters_coursework,Psychology,class_promo
+U1183,8,masters_coursework,Biology,class_promo
+U1184,8,masters_coursework,Computer Science,class_promo
+U1185,8,faculty,Biology,library_workshop
+U1186,8,masters_coursework,Engineering,class_promo
+U1187,8,faculty,Computer Science,campus_flyer
+U1188,8,masters_coursework,Public Health,class_promo
+U1189,8,research_staff,Biology,library_workshop
+U1190,8,masters_coursework,Biology,campus_flyer
+U1191,8,masters_coursework,Biology,class_promo
+U1192,8,masters_coursework,Engineering,class_promo
+U1193,8,faculty,Engineering,library_workshop
+U1194,8,faculty,Computer Science,library_workshop
+U1195,8,masters_coursework,Education,campus_flyer
+U1196,8,masters_coursework,Economics,social
+U1197,8,masters_coursework,Economics,campus_flyer
+U1198,8,masters_coursework,Economics,class_promo
+U1199,8,masters_coursework,Public Health,word_of_mouth
+U1200,8,masters_coursework,Engineering,class_promo
+U1201,8,masters_coursework,Economics,campus_flyer
+U1202,8,masters_coursework,Public Health,class_promo
+U1203,8,masters_coursework,Education,campus_flyer
+U1204,8,masters_coursework,Psychology,class_promo
+U1205,8,masters_coursework,Biology,social
+U1206,8,research_staff,Biology,library_workshop
+U1207,8,masters_coursework,Engineering,campus_flyer
+U1208,8,phd_thesis,Psychology,word_of_mouth
+U1209,8,masters_coursework,Economics,social
+U1210,8,masters_coursework,Engineering,class_promo
+U1211,8,phd_thesis,Economics,word_of_mouth
+U1212,8,masters_coursework,Biology,class_promo
+U1213,8,phd_thesis,Engineering,social
+U1214,8,masters_coursework,Public Health,social
+U1215,8,masters_coursework,Education,class_promo
+U1216,8,phd_thesis,Education,word_of_mouth
+U1217,8,masters_coursework,Education,class_promo
+U1218,8,masters_coursework,Education,class_promo
+U1219,8,masters_coursework,Engineering,class_promo
+U1220,8,phd_thesis,Biology,word_of_mouth
+U1221,8,masters_coursework,Public Health,campus_flyer
+U1222,8,faculty,Psychology,library_workshop
+U1223,8,masters_coursework,Public Health,social
+U1224,8,masters_coursework,Psychology,class_promo
+U1225,8,masters_coursework,Psychology,class_promo
+U1226,8,phd_thesis,Public Health,word_of_mouth
+U1227,8,faculty,Public Health,social
+U1228,8,masters_coursework,Engineering,campus_flyer
+U1229,8,masters_coursework,Public Health,word_of_mouth
+U1230,8,masters_coursework,Public Health,class_promo
+U1231,8,masters_coursework,Public Health,class_promo
+U1232,8,faculty,Education,campus_flyer
+U1233,8,masters_coursework,Psychology,class_promo
+U1234,8,masters_coursework,Public Health,campus_flyer
+U1235,8,masters_coursework,Education,class_promo
+U1236,8,masters_coursework,Public Health,class_promo
+U1237,8,masters_coursework,Public Health,class_promo
+U1238,8,phd_thesis,Public Health,library_workshop
+U1239,8,masters_coursework,Engineering,class_promo
+U1240,8,masters_coursework,Public Health,class_promo
+U1241,8,masters_coursework,Public Health,class_promo
+U1242,8,masters_coursework,Engineering,class_promo
+U1243,8,masters_coursework,Education,campus_flyer
+U1244,8,masters_coursework,Computer Science,social
+U1245,8,masters_coursework,Psychology,word_of_mouth
+U1246,8,masters_coursework,Computer Science,class_promo
+U1247,8,masters_coursework,Engineering,social
+U1248,8,masters_coursework,Engineering,class_promo
+U1249,8,masters_coursework,Economics,campus_flyer
+U1250,8,masters_coursework,Computer Science,campus_flyer
+U1251,8,masters_coursework,Biology,campus_flyer
+U1252,8,phd_thesis,Psychology,word_of_mouth
+U1253,8,masters_coursework,Psychology,class_promo
+U1254,8,masters_coursework,Engineering,class_promo
+U1255,8,masters_coursework,Computer Science,class_promo
+U1256,8,masters_coursework,Biology,campus_flyer
+U1257,8,masters_coursework,Engineering,word_of_mouth
+U1258,8,phd_thesis,Economics,library_workshop
+U1259,8,masters_coursework,Psychology,class_promo
+U1260,8,faculty,Education,word_of_mouth
+U1261,8,research_staff,Psychology,word_of_mouth
+U1262,8,masters_coursework,Psychology,social
+U1263,8,research_staff,Engineering,word_of_mouth
+U1264,8,masters_coursework,Computer Science,class_promo
+U1265,8,masters_coursework,Economics,class_promo
+U1266,8,phd_thesis,Computer Science,library_workshop
+U1267,8,phd_thesis,Engineering,word_of_mouth
+U1268,8,masters_coursework,Economics,social
+U1269,8,masters_coursework,Public Health,campus_flyer
+U1270,8,masters_coursework,Economics,campus_flyer
+U1271,8,masters_coursework,Psychology,class_promo
+U1272,8,research_staff,Computer Science,library_workshop
+U1273,8,phd_thesis,Economics,word_of_mouth
+U1274,8,masters_coursework,Psychology,class_promo
+U1275,8,masters_coursework,Biology,class_promo
+U1276,8,masters_coursework,Engineering,class_promo
+U1277,8,research_staff,Education,word_of_mouth
+U1278,8,research_staff,Public Health,word_of_mouth
+U1279,8,research_staff,Public Health,word_of_mouth
+U1280,8,masters_coursework,Computer Science,class_promo
+U1281,8,masters_coursework,Computer Science,class_promo
+U1282,8,masters_coursework,Economics,class_promo
+U1283,8,masters_coursework,Education,campus_flyer
+U1284,8,masters_coursework,Public Health,class_promo
+U1285,8,masters_coursework,Economics,campus_flyer
+U1286,8,masters_coursework,Biology,campus_flyer
+U1287,8,faculty,Biology,campus_flyer
+U1288,8,masters_coursework,Biology,class_promo
+U1289,8,phd_thesis,Economics,library_workshop
+U1290,8,research_staff,Public Health,library_workshop
+U1291,8,masters_coursework,Engineering,class_promo
+U1292,8,masters_coursework,Public Health,class_promo
+U1293,8,phd_thesis,Engineering,social
+U1294,8,research_staff,Economics,library_workshop
+U1295,8,masters_coursework,Computer Science,class_promo
+U1296,8,masters_coursework,Computer Science,campus_flyer
+U1297,8,masters_coursework,Education,class_promo
+U1298,8,masters_coursework,Biology,social
+U1299,8,masters_coursework,Engineering,class_promo
+U1300,8,phd_thesis,Economics,class_promo
+U1301,8,masters_coursework,Psychology,class_promo
+U1302,8,masters_coursework,Education,class_promo
+U1303,8,masters_coursework,Psychology,class_promo
+U1304,8,research_staff,Education,word_of_mouth
+U1305,8,masters_coursework,Biology,word_of_mouth
+U1306,8,masters_coursework,Public Health,word_of_mouth
+U1307,8,phd_thesis,Education,class_promo
+U1308,8,masters_coursework,Computer Science,word_of_mouth
+U1309,8,masters_coursework,Psychology,campus_flyer
+U1310,8,masters_coursework,Public Health,campus_flyer
+U1311,8,phd_thesis,Biology,social
+U1312,8,phd_thesis,Computer Science,social
+U1313,8,masters_coursework,Economics,class_promo
+U1314,8,phd_thesis,Public Health,word_of_mouth
+U1315,8,masters_coursework,Engineering,class_promo
+U1316,8,masters_coursework,Biology,word_of_mouth
+U1317,8,masters_coursework,Computer Science,class_promo
+U1318,8,masters_coursework,Economics,class_promo
+U1319,8,masters_coursework,Computer Science,class_promo
+U1320,8,phd_thesis,Psychology,class_promo
+U1321,8,phd_thesis,Public Health,word_of_mouth
+U1322,8,masters_coursework,Public Health,campus_flyer
+U1323,8,masters_coursework,Education,class_promo
+U1324,8,masters_coursework,Economics,class_promo
+U1325,8,masters_coursework,Psychology,class_promo
+U1326,8,research_staff,Public Health,word_of_mouth
+U1327,8,masters_coursework,Computer Science,class_promo
+U1328,8,masters_coursework,Economics,campus_flyer
+U1329,8,phd_thesis,Public Health,library_workshop
+U1330,8,masters_coursework,Engineering,social
+U1331,8,masters_coursework,Computer Science,campus_flyer
+U1332,8,masters_coursework,Public Health,word_of_mouth
+U1333,8,masters_coursework,Education,class_promo
+U1334,8,phd_thesis,Psychology,social
+U1335,8,masters_coursework,Biology,class_promo
+U1336,8,masters_coursework,Education,campus_flyer
+U1337,8,masters_coursework,Biology,word_of_mouth
+U1338,8,masters_coursework,Engineering,campus_flyer
+U1339,8,masters_coursework,Economics,campus_flyer
+U1340,8,faculty,Computer Science,library_workshop
+U1341,8,research_staff,Computer Science,library_workshop
+U1342,8,phd_thesis,Public Health,word_of_mouth
+U1343,8,masters_coursework,Education,social
+U1344,8,masters_coursework,Engineering,campus_flyer
+U1345,8,masters_coursework,Public Health,class_promo
+U1346,8,masters_coursework,Public Health,class_promo
+U1347,8,phd_thesis,Biology,class_promo
+U1348,8,masters_coursework,Economics,class_promo
+U1349,8,masters_coursework,Computer Science,class_promo
+U1350,8,research_staff,Computer Science,campus_flyer
+U1351,8,masters_coursework,Engineering,class_promo
+U1352,8,masters_coursework,Biology,campus_flyer
+U1353,8,masters_coursework,Psychology,social
+U1354,8,masters_coursework,Biology,class_promo
+U1355,8,masters_coursework,Computer Science,social
+U1356,8,phd_thesis,Engineering,library_workshop
+U1357,8,research_staff,Computer Science,social
+U1358,8,masters_coursework,Education,campus_flyer
+U1359,8,masters_coursework,Engineering,social
+U1360,8,masters_coursework,Engineering,campus_flyer
+U1361,8,phd_thesis,Education,library_workshop
+U1362,8,masters_coursework,Public Health,campus_flyer
+U1363,8,masters_coursework,Public Health,campus_flyer
+U1364,8,masters_coursework,Education,campus_flyer
+U1365,8,phd_thesis,Public Health,word_of_mouth
+U1366,8,masters_coursework,Computer Science,campus_flyer
+U1367,8,masters_coursework,Economics,social
+U1368,8,research_staff,Economics,library_workshop
+U1369,8,masters_coursework,Economics,social
+U1370,8,masters_coursework,Education,word_of_mouth
+U1371,8,research_staff,Education,word_of_mouth
+U1372,8,masters_coursework,Psychology,campus_flyer
+U1373,8,faculty,Public Health,campus_flyer
+U1374,8,masters_coursework,Public Health,social
+U1375,8,masters_coursework,Computer Science,social
+U1376,8,masters_coursework,Computer Science,class_promo
+U1377,8,faculty,Psychology,library_workshop
+U1378,8,masters_coursework,Psychology,campus_flyer
+U1379,8,masters_coursework,Engineering,social
+U1380,8,masters_coursework,Computer Science,class_promo
+U1381,8,masters_coursework,Public Health,campus_flyer
+U1382,8,masters_coursework,Psychology,class_promo
+U1383,8,research_staff,Economics,word_of_mouth
+U1384,8,research_staff,Public Health,word_of_mouth
+U1385,8,masters_coursework,Psychology,class_promo
+U1386,8,masters_coursework,Education,social
+U1387,8,masters_coursework,Biology,word_of_mouth
+U1388,8,phd_thesis,Biology,library_workshop
+U1389,8,faculty,Engineering,library_workshop
+U1390,8,masters_coursework,Public Health,class_promo
+U1391,8,phd_thesis,Psychology,social
+U1392,8,research_staff,Education,word_of_mouth
+U1393,8,masters_coursework,Education,campus_flyer
+U1394,8,masters_coursework,Public Health,campus_flyer
+U1395,8,masters_coursework,Biology,campus_flyer
+U1396,8,masters_coursework,Economics,class_promo
+U1397,8,masters_coursework,Public Health,campus_flyer
+U1398,8,masters_coursework,Engineering,class_promo
+U1399,8,masters_coursework,Biology,class_promo
+U1400,8,masters_coursework,Education,campus_flyer

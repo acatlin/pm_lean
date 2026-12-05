@@ -1,0 +1,269 @@
+ticket_id,user_id,week,category,text
+K0001,U0004,1,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0002,U0008,1,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0003,U0037,1,too_slow,Too slow to use the night before a deadline.
+K0004,U0045,1,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0005,U0057,1,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0006,U0064,1,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0007,U0065,1,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0008,U0067,1,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0009,U0071,1,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0010,U0085,1,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0011,U0087,1,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0012,U0089,1,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0013,U0003,2,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0014,U0067,2,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0015,U0076,2,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0016,U0091,2,too_slow,Too slow to use the night before a deadline.
+K0017,U0101,2,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0018,U0105,2,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0019,U0106,2,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0020,U0108,2,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0021,U0120,2,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0022,U0127,2,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0023,U0130,2,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0024,U0144,2,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0025,U0173,2,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0026,U0177,2,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0027,U0183,2,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0028,U0196,2,too_slow,Too slow to use the night before a deadline.
+K0029,U0012,3,export_formatting,Exported Word file loses the heading styles.
+K0030,U0021,3,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0031,U0154,3,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0032,U0206,3,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0033,U0243,3,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0034,U0246,3,export_formatting,The BibTeX export drops the page numbers.
+K0035,U0260,3,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0036,U0261,3,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0037,U0288,3,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0038,U0295,3,feature_request,I would like it to flag retracted papers in my bibliography.
+K0039,U0303,3,too_slow,Too slow to use the night before a deadline.
+K0040,U0306,3,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0041,U0328,3,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0042,U0334,3,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0043,U0035,4,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0044,U0053,4,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0045,U0085,4,export_formatting,The BibTeX export drops the page numbers.
+K0046,U0144,4,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0047,U0216,4,feature_request,Please add a Zotero import so I can audit my own library.
+K0048,U0288,4,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0049,U0290,4,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0050,U0299,4,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0051,U0309,4,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0052,U0345,4,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0053,U0354,4,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0054,U0355,4,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0055,U0377,4,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0056,U0379,4,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0057,U0382,4,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0058,U0396,4,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0059,U0398,4,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0060,U0406,4,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0061,U0409,4,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0062,U0417,4,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0063,U0421,4,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0064,U0432,4,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0065,U0125,5,login_billing,How do I delete my account?
+K0066,U0158,5,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0067,U0163,5,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0068,U0163,5,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0069,U0201,5,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0070,U0217,5,export_formatting,Exported Word file loses the heading styles.
+K0071,U0268,5,too_slow,Too slow to use the night before a deadline.
+K0072,U0337,5,export_formatting,The BibTeX export drops the page numbers.
+K0073,U0370,5,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0074,U0417,5,export_formatting,The BibTeX export drops the page numbers.
+K0075,U0508,5,too_slow,Too slow to use the night before a deadline.
+K0076,U0522,5,too_slow,Too slow to use the night before a deadline.
+K0077,U0530,5,too_slow,Too slow to use the night before a deadline.
+K0078,U0531,5,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0079,U0555,5,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0080,U0555,5,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0081,U0556,5,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0082,U0559,5,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0083,U0564,5,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0084,U0566,5,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0085,U0586,5,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0086,U0590,5,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0087,U0601,5,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0088,U0631,5,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0089,U0637,5,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0090,U0640,5,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0091,U0649,5,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0092,U0650,5,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0093,U0655,5,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0094,U0656,5,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0095,U0657,5,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0096,U0661,5,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0097,U0668,5,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0098,U0673,5,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0099,U0097,6,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0100,U0118,6,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0101,U0187,6,feature_request,Please add a Zotero import so I can audit my own library.
+K0102,U0293,6,login_billing,Password reset email never arrives.
+K0103,U0327,6,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0104,U0331,6,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0105,U0361,6,export_formatting,The BibTeX export drops the page numbers.
+K0106,U0387,6,feature_request,Could you support systematic review protocols (PRISMA)?
+K0107,U0398,6,login_billing,Password reset email never arrives.
+K0108,U0421,6,export_formatting,The BibTeX export drops the page numbers.
+K0109,U0431,6,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0110,U0443,6,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0111,U0506,6,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0112,U0549,6,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0113,U0568,6,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0114,U0640,6,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0115,U0653,6,feature_request,Dark mode please.
+K0116,U0711,6,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0117,U0715,6,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0118,U0717,6,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0119,U0718,6,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0120,U0734,6,too_slow,Too slow to use the night before a deadline.
+K0121,U0751,6,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0122,U0751,6,login_billing,How do I delete my account?
+K0123,U0753,6,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0124,U0759,6,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0125,U0762,6,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0126,U0770,6,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0127,U0772,6,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0128,U0774,6,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0129,U0778,6,login_billing,I can't log in with my university single sign-on.
+K0130,U0781,6,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0131,U0781,6,too_slow,Too slow to use the night before a deadline.
+K0132,U0791,6,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0133,U0799,6,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0134,U0806,6,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0135,U0818,6,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0136,U0855,6,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0137,U0865,6,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0138,U0877,6,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0139,U0878,6,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0140,U0883,6,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0141,U0885,6,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0142,U0890,6,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0143,U0031,7,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0144,U0098,7,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0145,U0176,7,login_billing,How do I delete my account?
+K0146,U0286,7,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0147,U0372,7,login_billing,I can't log in with my university single sign-on.
+K0148,U0386,7,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0149,U0386,7,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0150,U0420,7,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0151,U0454,7,login_billing,I can't log in with my university single sign-on.
+K0152,U0478,7,feature_request,Please add a Zotero import so I can audit my own library.
+K0153,U0705,7,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0154,U0707,7,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0155,U0713,7,too_slow,Too slow to use the night before a deadline.
+K0156,U0716,7,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0157,U0728,7,export_formatting,The BibTeX export drops the page numbers.
+K0158,U0728,7,feature_request,I would like it to flag retracted papers in my bibliography.
+K0159,U0732,7,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0160,U0738,7,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0161,U0762,7,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0162,U0825,7,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0163,U0891,7,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0164,U0892,7,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0165,U0901,7,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0166,U0907,7,too_slow,Too slow to use the night before a deadline.
+K0167,U0912,7,too_slow,Too slow to use the night before a deadline.
+K0168,U0919,7,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0169,U0940,7,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0170,U0941,7,login_billing,I can't log in with my university single sign-on.
+K0171,U0945,7,feature_request,Can it check the reference list I already have instead of writing a new one?
+K0172,U0947,7,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0173,U0947,7,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0174,U0962,7,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0175,U0968,7,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0176,U0970,7,feature_request,I would like it to flag retracted papers in my bibliography.
+K0177,U0995,7,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0178,U0996,7,too_slow,Too slow to use the night before a deadline.
+K0179,U1002,7,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0180,U1015,7,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0181,U1021,7,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0182,U1025,7,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0183,U1027,7,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0184,U1037,7,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0185,U1052,7,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0186,U1057,7,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0187,U1060,7,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0188,U1063,7,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0189,U1093,7,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0190,U1102,7,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0191,U1107,7,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0192,U1110,7,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0193,U1111,7,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0194,U1116,7,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0195,U1117,7,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0196,U1118,7,too_slow,Too slow to use the night before a deadline.
+K0197,U1128,7,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0198,U0189,8,export_formatting,Exported Word file loses the heading styles.
+K0199,U0292,8,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0200,U0386,8,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0201,U0481,8,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0202,U0567,8,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0203,U0759,8,feature_request,Can it write the whole thesis chapter?
+K0204,U0810,8,output_too_generic,Nothing here I could not get from the first page of a search engine.
+K0205,U0823,8,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0206,U0824,8,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0207,U0826,8,login_billing,I can't log in with my university single sign-on.
+K0208,U0840,8,feature_request,I would like it to flag retracted papers in my bibliography.
+K0209,U0884,8,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0210,U0895,8,login_billing,Password reset email never arrives.
+K0211,U0899,8,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0212,U0927,8,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0213,U0933,8,feature_request,Please add a Zotero import so I can audit my own library.
+K0214,U0975,8,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0215,U0994,8,wrong_citation,Reference 14 says the opposite of what the review claims it says.
+K0216,U0996,8,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0217,U1010,8,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0218,U1030,8,feature_request,Could you support systematic review protocols (PRISMA)?
+K0219,U1041,8,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0220,U1112,8,login_billing,Password reset email never arrives.
+K0221,U1119,8,too_slow,Too slow to use the night before a deadline.
+K0222,U1125,8,export_formatting,APA 7 formatting is wrong for sources with more than 20 authors.
+K0223,U1131,8,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0224,U1145,8,feature_request,I would like it to flag retracted papers in my bibliography.
+K0225,U1146,8,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0226,U1148,8,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0227,U1158,8,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0228,U1163,8,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0229,U1164,8,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0230,U1165,8,too_slow,Too slow to use the night before a deadline.
+K0231,U1168,8,feature_request,Could you support systematic review protocols (PRISMA)?
+K0232,U1176,8,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0233,U1184,8,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0234,U1208,8,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0235,U1211,8,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0236,U1213,8,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0237,U1216,8,too_slow,Too slow to use the night before a deadline.
+K0238,U1218,8,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0239,U1228,8,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0240,U1254,8,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0241,U1263,8,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0242,U1275,8,too_slow,The full review ran for 20 minutes and I gave up and closed the tab.
+K0243,U1281,8,wrong_citation,A cited study was retracted in 2021 and the review presents it as current evidence.
+K0244,U1290,8,feature_request,I would like it to flag retracted papers in my bibliography.
+K0245,U1291,8,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0246,U1293,8,too_slow,Too slow to use the night before a deadline.
+K0247,U1294,8,export_formatting,The BibTeX export drops the page numbers.
+K0248,U1295,8,feature_request,Could you support systematic review protocols (PRISMA)?
+K0249,U1296,8,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0250,U1300,8,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0251,U1301,8,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0252,U1302,8,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0253,U1305,8,output_too_generic,It lists papers but does not compare them or say where they disagree.
+K0254,U1318,8,login_billing,I can't log in with my university single sign-on.
+K0255,U1327,8,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0256,U1331,8,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0257,U1338,8,wrong_citation,Several citations have the wrong year and one has the wrong journal. I can't hand this in.
+K0258,U1351,8,export_formatting,Exported Word file loses the heading styles.
+K0259,U1361,8,too_slow,Too slow to use the night before a deadline.
+K0260,U1368,8,too_slow,It is still 'reading sources' after a quarter of an hour. Is it stuck?
+K0261,U1379,8,login_billing,Password reset email never arrives.
+K0262,U1387,8,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.
+K0263,U1389,8,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0264,U1390,8,feature_request,Can it check the reference list I already have instead of writing a new one?
+K0265,U1393,8,output_too_generic,The review reads like a textbook summary. It does not address my actual research question.
+K0266,U1394,8,wrong_citation,"I had to check every reference by hand, which took longer than writing the section myself."
+K0267,U1395,8,wrong_citation,The agent cited a real author but the paper title is made up. My advisor caught it.
+K0268,U1398,8,wrong_citation,Two of the papers in my review do not exist. I searched the DOI and the journal and found nothing.

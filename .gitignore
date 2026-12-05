@@ -1,0 +1,7 @@
+# Instructor-only material: answer keys and solutions. Keep out of the public repository.
+instructor/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

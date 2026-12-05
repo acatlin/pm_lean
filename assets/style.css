@@ -1,0 +1,167 @@
+/* Lean Thinking for AI Product Management — site styles */
+:root {
+  --paper: #faf7f0;
+  --sand: #f0eadc;
+  --line: #ddd5c3;
+  --ink: #14213d;
+  --soft: #47526b;
+  --blue: #2456c8;
+  --orange: #b8500a;
+  --orange-bg: #e8731a;
+  --green: #17805a;
+  --blue-tint: #e6edfb;
+  --orange-tint: #fbe9da;
+  --green-tint: #def1e9;
+  --code-bg: #14213d;
+  --code-ink: #faf7f0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #10192e;
+    --sand: #1a2742;
+    --line: #2c3b5c;
+    --ink: #f3efe6;
+    --soft: #b9c3d6;
+    --blue: #8fb0ff;
+    --orange: #f5a25c;
+    --orange-bg: #e8731a;
+    --green: #6fd3a8;
+    --blue-tint: #1b2b52;
+    --orange-tint: #3a2616;
+    --green-tint: #14342a;
+    --code-bg: #0a1122;
+    --code-ink: #f3efe6;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+}
+h1, h2, h3, .brand, .step-num {
+  font-family: "Space Grotesk", "Inter", system-ui, Arial, sans-serif;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin: 0 0 1rem; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 3rem 0 0.8rem; }
+h3 { font-size: 1.2rem; margin: 1.6rem 0 0.4rem; }
+p { margin: 0 0 1.1rem; }
+a { color: var(--blue); text-underline-offset: 3px; }
+a:hover { color: var(--orange); }
+img { max-width: 100%; height: auto; }
+
+/* Header and navigation */
+.site-header { border-bottom: 1px solid var(--line); background: var(--paper); position: sticky; top: 0; z-index: 10; }
+.site-header .inner { max-width: 1100px; margin: 0 auto; padding: 0.7rem 1.25rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; }
+.brand { font-weight: 700; font-size: 1.05rem; color: var(--ink); text-decoration: none; display: flex; align-items: center; gap: 0.6rem; }
+.dots { display: inline-flex; gap: 4px; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+.dots i:nth-child(1) { background: #5b8cff; }
+.dots i:nth-child(2) { background: #e8731a; }
+.dots i:nth-child(3) { background: #3dbe8b; }
+nav.main { display: flex; flex-wrap: wrap; gap: 0.2rem 0.3rem; font-size: 0.92rem; }
+nav.main a { color: var(--soft); text-decoration: none; padding: 0.25rem 0.6rem; border-radius: 999px; }
+nav.main a:hover { background: var(--sand); color: var(--ink); }
+nav.main a.here { background: var(--ink); color: var(--paper); }
+
+/* Layout */
+main { max-width: 780px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+main.wide { max-width: 1100px; }
+.eyebrow { font-size: 0.82rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--orange); margin: 0 0 0.8rem; }
+.lede { font-size: 1.3rem; line-height: 1.5; color: var(--soft); margin-bottom: 2rem; }
+.meta { color: var(--soft); font-size: 0.95rem; }
+
+/* Cards and grids */
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin: 1.5rem 0; }
+.card { background: var(--sand); border-radius: 14px; padding: 1.3rem 1.4rem; }
+.card h3 { margin-top: 0; }
+.card p:last-child { margin-bottom: 0; }
+.card.link { text-decoration: none; color: var(--ink); display: block; border: 1px solid transparent; }
+.card.link:hover { border-color: var(--ink); color: var(--ink); }
+.card .step-num { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.12em; color: var(--orange); display: block; margin-bottom: 0.4rem; }
+.top-blue { border-top: 5px solid #2456c8; }
+.top-orange { border-top: 5px solid #e8731a; }
+.top-green { border-top: 5px solid #17805a; }
+
+/* Callouts */
+.callout { border-left: 5px solid var(--orange-bg); background: var(--orange-tint); padding: 1rem 1.3rem; border-radius: 0 12px 12px 0; margin: 1.6rem 0; }
+.callout.blue { border-color: #2456c8; background: var(--blue-tint); }
+.callout.green { border-color: #17805a; background: var(--green-tint); }
+.callout p:last-child, .callout ul:last-child { margin-bottom: 0; }
+.callout strong.label { display: block; font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.3rem; }
+
+blockquote { margin: 1.8rem 0; padding: 0 0 0 1.3rem; border-left: 5px solid var(--ink); font-family: "Space Grotesk", sans-serif; font-size: 1.35rem; line-height: 1.35; }
+blockquote cite { display: block; font-family: "Inter", sans-serif; font-size: 0.95rem; font-style: normal; color: var(--soft); margin-top: 0.6rem; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; margin: 1.4rem 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.96rem; }
+th, td { text-align: left; padding: 0.65rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--ink); color: var(--paper); font-weight: 600; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Figures */
+figure { margin: 2rem 0; }
+figure svg, figure img { display: block; width: 100%; border-radius: 12px; }
+figcaption { font-size: 0.9rem; color: var(--soft); margin-top: 0.6rem; }
+.diagram { background: var(--sand); border-radius: 14px; padding: 1rem; }
+.diagram text { font-family: "Inter", system-ui, Arial, sans-serif; fill: var(--ink); }
+.diagram .soft { fill: var(--soft); }
+
+/* Check yourself */
+details { background: var(--sand); border-radius: 12px; padding: 0.9rem 1.2rem; margin: 0.7rem 0; }
+details summary { cursor: pointer; font-weight: 600; }
+details[open] summary { margin-bottom: 0.6rem; }
+details p:last-child { margin-bottom: 0; }
+
+/* Code and prompts */
+code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 0.9em; background: var(--sand); padding: 0.1em 0.35em; border-radius: 5px; }
+pre { background: var(--code-bg); color: var(--code-ink); padding: 1.1rem 1.3rem; border-radius: 12px; overflow-x: auto; font-size: 0.88rem; line-height: 1.55; white-space: pre-wrap; }
+pre code { background: none; padding: 0; color: inherit; }
+.prompt-box { position: relative; margin: 1.4rem 0; }
+.copy-btn { position: absolute; top: 0.6rem; right: 0.6rem; background: var(--orange-bg); color: #14213d; border: 0; border-radius: 8px; padding: 0.35rem 0.8rem; font: 600 0.85rem "Inter", sans-serif; cursor: pointer; }
+.copy-btn:hover { filter: brightness(1.08); }
+
+/* Resource list */
+.res { list-style: none; padding: 0; margin: 1rem 0 2rem; }
+.res li { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+.res .title { font-weight: 600; }
+.res .tags { display: block; font-size: 0.82rem; color: var(--soft); margin: 0.15rem 0 0.25rem; }
+.pill { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--blue-tint); color: var(--blue); margin-right: 0.3rem; }
+.pill.video { background: var(--orange-tint); color: var(--orange); }
+.pill.paper { background: var(--green-tint); color: var(--green); }
+
+/* Buttons */
+.btn { display: inline-block; background: var(--ink); color: var(--paper); text-decoration: none; padding: 0.7rem 1.2rem; border-radius: 10px; font-weight: 600; margin: 0.3rem 0.5rem 0.3rem 0; }
+.btn:hover { background: var(--orange-bg); color: #14213d; }
+.btn.ghost { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
+
+/* Page-to-page navigation */
+.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.pager a { text-decoration: none; font-weight: 600; }
+.pager span { display: block; font-size: 0.8rem; font-weight: 400; color: var(--soft); letter-spacing: 0.1em; text-transform: uppercase; }
+.pager .next { text-align: right; margin-left: auto; }
+
+footer.site { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.88rem; }
+footer.site .inner { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1.25rem 2.5rem; }
+
+.hero { padding: 1rem 0 0.5rem; }
+.video { position: relative; padding-bottom: 56.25%; height: 0; border-radius: 12px; overflow: hidden; background: var(--sand); margin: 1.4rem 0; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+ol.steps { counter-reset: s; list-style: none; padding: 0; }
+ol.steps > li { counter-increment: s; position: relative; padding: 0 0 1.2rem 3.2rem; }
+ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--ink); color: var(--paper); font: 700 1rem "Space Grotesk", sans-serif; display: grid; place-items: center; }
+
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  main { padding-top: 2rem; }
+  .site-header { position: static; }
+}

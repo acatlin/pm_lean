@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Build, measure, learn · Lean Thinking for AI Product Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+<a class="brand" href="index.html"><span class="dots"><i></i><i></i><i></i></span>Lean Thinking for AI PM</a>
+<nav class="main">
+<a href="index.html">Start</a>
+<a href="origins.html">1 Origins</a>
+<a href="customers.html">2 Customers</a>
+<a href="experiments.html">3 Experiments</a>
+<a href="ai-agents.html">4 AI and agents</a>
+<a href="practice.html">5 Practice</a>
+<a href="library.html">Library</a>
+</nav></div></header>
+
+<main>
+<p class="eyebrow">Page 3 of 5 · about 12 minutes</p>
+<h1>Build, measure, learn</h1>
+<p class="lede">Eric Ries turned customer development into an experiment loop. The unit of progress is not code shipped or features finished. It is what you have learned about customers, backed by evidence.</p>
+
+<h2>Progress means validated learning</h2>
+<p>Ries defines a startup as “a human institution designed to create a new product or service under conditions of extreme uncertainty.” Notice what the definition leaves out. It says nothing about company size or funding. A team inside a large firm building its first agent fits it exactly.</p>
+<p>Under that much uncertainty, the usual measures of progress mislead. A team can hit every milestone, on time and on budget, and deliver something nobody uses. Ries calls this “achieving failure.” He proposes a different measure: <strong>validated learning</strong>, which is a belief about customers that you have tested and can support with data from real behaviour.</p>
+
+<h2>The loop</h2>
+<figure>
+<div class="diagram">
+<svg viewBox="0 0 880 420" role="img" aria-label="The build-measure-learn loop. Ideas are built into a product, the product is measured to give data, and learning from the data produces new ideas. Planning runs in the opposite direction: decide what to learn, then what to measure, then what to build.">
+<defs><marker id="a2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--ink)"/></marker></defs>
+<circle cx="440" cy="70" r="52" style="fill:var(--blue-tint);stroke:var(--blue)" stroke-width="2"/>
+<text x="440" y="76" text-anchor="middle" font-size="18" font-weight="600">Ideas</text>
+<circle cx="680" cy="330" r="52" style="fill:var(--orange-tint);stroke:var(--orange-bg)" stroke-width="2"/>
+<text x="680" y="336" text-anchor="middle" font-size="18" font-weight="600">Product</text>
+<circle cx="200" cy="330" r="52" style="fill:var(--green-tint);stroke:var(--green)" stroke-width="2"/>
+<text x="200" y="336" text-anchor="middle" font-size="18" font-weight="600">Data</text>
+<path d="M488,95 Q640,150 668,274" fill="none" style="stroke:var(--ink)" stroke-width="2.5" marker-end="url(#a2)"/>
+<path d="M626,340 Q440,380 256,340" fill="none" style="stroke:var(--ink)" stroke-width="2.5" marker-end="url(#a2)"/>
+<path d="M212,276 Q240,150 390,96" fill="none" style="stroke:var(--ink)" stroke-width="2.5" marker-end="url(#a2)"/>
+<text x="655" y="165" font-size="22" font-weight="700" style="fill:var(--orange)">BUILD</text>
+<text x="440" y="400" text-anchor="middle" font-size="22" font-weight="700" style="fill:var(--green)">MEASURE</text>
+<text x="225" y="165" text-anchor="end" font-size="22" font-weight="700" style="fill:var(--blue)">LEARN</text>
+<text x="440" y="215" text-anchor="middle" font-size="15" class="soft">Run the loop clockwise.</text>
+<text x="440" y="238" text-anchor="middle" font-size="15" class="soft">Plan it anticlockwise.</text>
+<text x="440" y="261" text-anchor="middle" font-size="15" class="soft">Minimise the time for one full turn.</text>
+</svg>
+</div>
+<figcaption>The build-measure-learn loop, after Eric Ries.</figcaption>
+</figure>
+<p>You run the loop in the order build, measure, learn. You <em>plan</em> it backwards. Start with what you need to learn. Then decide what you would have to measure to learn it. Only then decide the least you can build to get that measurement. Teams that start with “what shall we build?” usually build too much.</p>
+<p>The goal is to shorten the time for one full turn. A team that completes ten loops in a month will know more than a team that completes one, whatever the quality of their first idea.</p>
+
+<h2>Find the leap-of-faith assumptions</h2>
+<p>Every product plan rests on a few beliefs that must be true for it to work and that nobody has checked. Ries calls them leap-of-faith assumptions and names two that matter most.</p>
+<div class="grid">
+<div class="card top-blue"><h3>Value hypothesis</h3><p>Does the product deliver value to customers once they use it? Evidence: they come back, they finish the task, they pay.</p></div>
+<div class="card top-orange"><h3>Growth hypothesis</h3><p>How will new customers find the product? Evidence: referrals, repeat use, a channel that costs less than a customer is worth.</p></div>
+</div>
+<p>List your assumptions, then rank them by two things: how badly the plan fails if the assumption is wrong, and how little evidence you have for it. Test the one that scores highest on both first.</p>
+
+<h2>The minimum viable product is an experiment</h2>
+<p>Ries defines the minimum viable product, or MVP, as the version of a new product that lets a team collect the most validated learning about customers with the least effort. It is not a small or shoddy first release. It is whatever lets you test your riskiest assumption soonest. Often it is not a product at all.</p>
+<div class="table-wrap">
+<table>
+<tr><th>Type</th><th>What you build</th><th>What it tests</th><th>Classic example</th></tr>
+<tr><td><strong>Fake door</strong> or landing page</td><td>A page or button describing the product, with a sign-up</td><td>Do people want this enough to act?</td><td>Dropbox posted a three-minute video of a product that barely existed. By Drew Houston’s account the waiting list went from 5,000 to 75,000 overnight.</td></tr>
+<tr><td><strong>Concierge</strong></td><td>Nothing. You deliver the service by hand to a few customers.</td><td>Is the outcome valuable? What does delivering it involve?</td><td>Ries describes Food on the Table, whose founders planned meals and shopping lists in person for their first customer.</td></tr>
+<tr><td><strong>Wizard of Oz</strong></td><td>A real-looking interface with a person doing the work behind it</td><td>Will people use it, and how?</td><td>Zappos founder Nick Swinmurn photographed shoes in a local shop, listed them online, and bought each pair at full price when it sold.</td></tr>
+<tr><td><strong>Single feature</strong></td><td>One thing, done properly</td><td>Is this the core of the value?</td><td>Shipping only the step customers said they hate most.</td></tr>
+</table>
+</div>
+
+<h2>Measure what could change your mind</h2>
+<p><strong>Vanity metrics</strong> go up whatever you do, and feel good. Total sign-ups, total page views and cumulative tasks run are the usual ones. <strong>Actionable metrics</strong> connect a specific change to a specific result, so that you can tell whether the change worked. Ries asks that metrics pass three tests, the three As.</p>
+<div class="grid">
+<div class="card"><h3>Actionable</h3><p>It shows clear cause and effect.</p></div>
+<div class="card"><h3>Accessible</h3><p>Everyone on the team can understand it.</p></div>
+<div class="card"><h3>Auditable</h3><p>You can trace it back to real customers and check it.</p></div>
+</div>
+<p>Two tools from your own field do most of the work. <strong>Cohort analysis</strong> groups customers by when they arrived and follows each group separately, so that a flood of new sign-ups cannot hide the fact that earlier users have left. <strong>Split tests</strong>, also called A/B tests, show a change to some users and not others.</p>
+<p>Ries calls the discipline of tracking these numbers <strong>innovation accounting</strong>. It has three steps: use an MVP to establish a baseline, try changes to improve on the baseline, then decide.</p>
+
+<h2>Pivot or persevere</h2>
+<p>If the numbers move towards the target, persevere. If repeated changes do not move them, pivot. A pivot is a structured change of direction that tests a new fundamental hypothesis while keeping what you have learned. Common kinds:</p>
+<ul>
+<li><strong>Zoom-in:</strong> one feature becomes the whole product.</li>
+<li><strong>Zoom-out:</strong> the whole product becomes one feature of something larger.</li>
+<li><strong>Customer segment:</strong> the product solves a real problem, but for different people than you expected.</li>
+<li><strong>Customer need:</strong> the customers are right, but their important problem is a different one.</li>
+<li><strong>Channel</strong> or <strong>value capture:</strong> the product stays, and how you reach or charge customers changes.</li>
+</ul>
+
+<div class="callout">
+<strong class="label">Borrow a habit from statistics</strong>
+<p>Write down your success threshold before you collect the data. “If fewer than 30 percent of sign-ups run a second task within a week, we pivot.” A threshold chosen after the result is in will always be met. This is the product version of pre-registering a study.</p>
+</div>
+
+<h2>Three methods, one rhythm</h2>
+<p>Lean startup is often set against design thinking and agile, as if a team had to pick one. They answer different questions and work best in sequence. Discovery finds the right problem. Validation tests whether your solution to it holds. Delivery ships in small increments and feeds what it learns back to discovery.</p>
+<figure>
+<img src="assets/continuous-product-learning-loop.jpg" alt="Infographic titled The Continuous Product Learning Loop. Phase 1, discovery (design thinking): map behavioural friction and define a single hypothesis. Phase 2, validation (lean startup): prototype rapidly and measure real commitment. Phase 3, delivery (agile): ship small increments and instrument telemetry. Telemetry, support tickets and retention cohorts feed back into discovery." width="1600" height="893">
+<figcaption>The continuous product learning loop. Lean startup is the validation phase in the middle, and it depends on the phases either side.</figcaption>
+</figure>
+<p>This five-minute video walks through the same picture. Watch for one line in particular: a click proves curiosity, and a return visit proves value.</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/0lHIauiMU5I" title="Why the best teams stitch design thinking, lean startup and agile into one learning rhythm" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="meta">“Why The Best Teams Stitch Design Thinking, Lean Startup, and Agile Into One Learning Rhythm”, itinai, 5 minutes. <a href="https://www.youtube.com/watch?v=0lHIauiMU5I">Watch on YouTube</a>.</p>
+
+<h2>Does it work? The evidence, and the limits</h2>
+<p><strong>Most ideas are wrong, including good ones.</strong> Ron Kohavi and colleagues reported that of the ideas Microsoft tested in controlled experiments, <a href="https://ai.stanford.edu/~ronnyk/ExPThinkWeek2009Public.pdf">only about one third improved the metric they were designed to improve</a>. The rest did nothing or made things worse. These were ideas that smart, well-informed teams thought worth building.</p>
+<p><strong>Thinking like a scientist helps.</strong> In a randomised controlled trial, Arnaldo Camuffo and colleagues gave 116 Italian startups the same entrepreneurship training. One group was also taught to frame hypotheses and test them rigorously. That group <a href="https://www.unibocconi.it/en/news/entrepreneurs-who-think-scientists-get-better-results">performed better and were more likely to pivot</a>, and were no more likely to drop out.</p>
+<p><strong>The method has limits.</strong> Teppo Felin and colleagues argue that <a href="https://dspace.mit.edu/handle/1721.1/134124">lean startup says little about where good hypotheses come from</a>. Customers can tell you whether your idea solves their problem. They will not hand you a new theory of what is valuable. Others point out that some products, such as a rocket or a new chip, cannot begin as a small experiment. And Blank himself is careful: he claims that lean methods produce fewer failures across many ventures, not that they guarantee any one of them.</p>
+
+<h2>Check yourself</h2>
+<details><summary>Why plan the loop backwards?</summary><p>Because what you need to learn determines what you must measure, and that determines the least you can build. Starting from the build step leads teams to build more than the experiment needs.</p></details>
+<details><summary>Your agent has 1,400 sign-ups and the number rises every week. Is that good news?</summary><p>You cannot tell. Cumulative sign-ups can only go up. Ask how many of the people who signed up four weeks ago are still using it. That is a cohort question, and it can go either way.</p></details>
+<details><summary>What separates a pivot from giving up?</summary><p>A pivot keeps what the team has learned and tests a new, specific hypothesis. Giving up discards the learning. Changing direction without a new hypothesis is just wandering.</p></details>
+
+<div class="pager">
+<a href="customers.html"><span>Back</span>2. Customers first</a>
+<a class="next" href="ai-agents.html"><span>Next</span>4. Lean for AI and agents</a>
+</div>
+</main>
+
+<footer class="site"><div class="inner">Lean Thinking for AI Product Management · a short course module for graduate data science students.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
